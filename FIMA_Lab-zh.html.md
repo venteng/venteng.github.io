@@ -18,7 +18,9 @@ Finance ∙ Intelligence ∙ Math ∙ Analytics
 
 ### 1. **可解釋 AI 與金融科技**
 
-我們建立兼具機器學習準確度與透明度的信用評分與違約預測模型，讓銀行與監理機關看得懂。相關研究：可解釋的先分群再預測信用評分（[IRFA 2024](https://doi.org/10.1016/j.irfa.2023.103005)）、符合歐盟 AI 法案的信用評分（[AEL 2026](https://doi.org/10.1080/13504851.2026.2710263)）、美國銀行倒閉預測（[AEL 2024](https://doi.org/10.1080/13504851.2023.2186353)）。演講：以獲利為目標的信用評分，歐洲中央銀行，2026（投影片 [pdf](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)）。
+我們建立兼具機器學習準確度與透明度的信用評分與違約預測模型，讓銀行與監理機關看得懂。相關研究：可解釋的先分群再預測信用評分（[IRFA 2024](https://doi.org/10.1016/j.irfa.2023.103005)）、符合歐盟 AI 法案的信用評分（[AEL 2026](https://doi.org/10.1080/13504851.2026.2710263)）、美國銀行倒閉預測（[AEL 2024](https://doi.org/10.1080/13504851.2023.2186353)）。
+
+🎤 演講：〈Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring〉，[Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng)，歐洲中央銀行，法蘭克福，2026 年 11 月 30 日 · [投影片 (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)
 
 ### 2. **交易與投資組合管理**
 

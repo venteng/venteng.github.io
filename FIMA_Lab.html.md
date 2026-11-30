@@ -18,7 +18,9 @@ Our research spans four pillars, and lab members collaborate across them.
 
 ### 1. **Explainable AI & FinTech**
 
-We build credit-scoring and default-prediction models that keep machine-learning accuracy yet stay transparent for banks and regulators. Related work: interpretable cluster-then-predict credit scoring ([IRFA 2024](https://doi.org/10.1016/j.irfa.2023.103005)), AI Act–compliant scoring ([AEL 2026](https://doi.org/10.1080/13504851.2026.2710263)), and US bank-failure prediction ([AEL 2024](https://doi.org/10.1080/13504851.2023.2186353)). Talk: profit-driven credit scoring, European Central Bank, 2026 (slides [pdf](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)).
+We build credit-scoring and default-prediction models that keep machine-learning accuracy yet stay transparent for banks and regulators. Related work: interpretable cluster-then-predict credit scoring ([IRFA 2024](https://doi.org/10.1016/j.irfa.2023.103005)), AI Act–compliant scoring ([AEL 2026](https://doi.org/10.1080/13504851.2026.2710263)), and US bank-failure prediction ([AEL 2024](https://doi.org/10.1080/13504851.2023.2186353)).
+
+🎤 Talk: "Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring", [Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng), European Central Bank, Frankfurt, 30 November 2026 · [slides (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)
 
 ### 2. **Trading & Portfolio Management**
 
