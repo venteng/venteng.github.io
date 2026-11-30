@@ -20,7 +20,7 @@ I am a Professor in the Department of Information Management and Finance at Nati
 📚 [Publications](https://venteng.github.io/Publication.html)<br>
 🧑‍🎓 [Lab Members](https://venteng.github.io/Students.html)<br>
 📖 [Teaching](https://venteng.github.io/Teaching.html)<br>
-🎤 Latest talk: profit-driven credit scoring, European Central Bank, 2026 (slides [pdf](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf))<br>
+🎤 Latest talk: profit-driven credit scoring, [Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng), European Central Bank, Frankfurt, 30 November 2026 · [slides (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)<br>
 ✉️ hwteng@nycu.edu.tw<br>
 
 

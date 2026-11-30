@@ -20,7 +20,7 @@ description: "國立陽明交通大學 教授"
 📚 [論文列表](https://venteng.github.io/Publication.html)<br>
 🧑‍🎓 [實驗室成員](https://venteng.github.io/Students-zh.html)<br>
 📖 [教學](https://venteng.github.io/Teaching-zh.html)<br>
-🎤 最新演講：以獲利為目標的信用評分，歐洲中央銀行，2026（投影片 [pdf](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)）<br>
+🎤 最新演講：以獲利為目標的信用評分，[Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng)，歐洲中央銀行，法蘭克福，2026 年 11 月 30 日 · [投影片 (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)<br>
 ✉️ hwteng@nycu.edu.tw<br>
 
 
