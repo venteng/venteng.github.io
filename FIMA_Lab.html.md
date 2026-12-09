@@ -20,19 +20,41 @@ Our research spans four pillars, and lab members collaborate across them.
 
 We build credit-scoring and default-prediction models that keep machine-learning accuracy yet stay transparent for banks and regulators. Related work: interpretable cluster-then-predict credit scoring ([IRFA 2024](https://doi.org/10.1016/j.irfa.2023.103005)), AI Act–compliant scoring ([AEL 2026](https://doi.org/10.1080/13504851.2026.2710263)), and US bank-failure prediction ([AEL 2024](https://doi.org/10.1080/13504851.2023.2186353)).
 
+**Current research**
+
+- 🚀 A transparent scorecard when profit and cost matter
+- 🚀 Graph neural networks
+- 🚀 Credit scoring and fraud detection
+
 🎤 Talk: "Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring", [Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng), European Central Bank, Frankfurt, 30 November 2026 · [slides (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)
 
 ### 2. **Trading & Portfolio Management**
 
 We forecast stock returns, earnings and Bitcoin volatility from market data and text, and build portfolios on those forecasts. Related work: news embeddings for intraday Bitcoin volatility ([FRL 2026](https://doi.org/10.1016/j.frl.2026.110976)), GPT-4o mini for Taiwan earnings ([JCSA 2026](https://venteng.github.io/papers/teng2026qualitative-AAM.pdf)), and risk-parity strategies with risk factors ([Journal of Risk 2025](https://doi.org/10.21314/JOR.2025.006)).
 
+**Current research**
+
+- 🚀 Return, volatility, and variance forecasts
+- 🚀 Accuracy versus profit in trading and portfolio management
+
 ### 3. **Financial Market Risk Management**
 
 We measure tail risk, Value-at-Risk and expected shortfall, for Basel capital, and study how digital assets are regulated. Related work: Bitcoin tail risk under Basel ([FRL 2025](https://doi.org/10.1016/j.frl.2025.108528)), digital-asset risks and regulation ([Financial Innovation 2026](https://doi.org/10.1186/s40854-025-00848-y)), and importance sampling for portfolio risk ([Computational Economics 2023](https://doi.org/10.1007/s10614-022-10294-y)).
 
+**Current research**
+
+- 🚀 VaR and expected shortfall
+- 🚀 Resilience of the semiconductor supply chain
+- 🚀 An early warning system for the financial markets
+
 ### 4. **Financial Derivatives Pricing**
 
 We design faster, more accurate Monte Carlo methods to price and hedge options, including cryptocurrency options. Related work: unbiased Greeks ([Finance and Stochastics 2011](https://doi.org/10.1007/s00780-010-0137-5)), optimal importance sampling ([Quantitative Finance 2016](https://doi.org/10.1080/14697688.2015.1136077)), and stochastic-volatility hedging of Deribit BTC options ([Journal of Futures and Options 2023](https://doi.org/10.2139/ssrn.4271856)).
+
+**Current research**
+
+- 🚀 Pricing non-existent options from existing options
+- 🚀 Pricing kernels among markets
 
 📚 Our publications: [Publications](https://venteng.github.io/Publication.html)
 
