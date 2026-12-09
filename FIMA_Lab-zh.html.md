@@ -63,7 +63,7 @@ Finance ∙ Intelligence ∙ Math ∙ Analytics
 1. 建議您修習我的 *Machine Learning & FinTech* 課程，培養研究所需的能力。
 2. **務必**參加每週三下午的實驗室會議。
 3. 若您來自其他系所，建議參考[修課規劃](https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&id=5997&serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c)，打好財務金融的基礎。
-4. 歡迎來信！✉️ [hwteng@nycu.edu.tw](mailto:hwteng@nycu.edu.tw)
+4. 歡迎來信，並附上成績單、讀書計畫與履歷！✉️ [hwteng@nycu.edu.tw](mailto:hwteng@nycu.edu.tw)
 
 
 ---

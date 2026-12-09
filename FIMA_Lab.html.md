@@ -63,7 +63,7 @@ We design faster, more accurate Monte Carlo methods to price and hedge options, 
 1. Enrolling in my *Machine Learning & FinTech* course is a great way to build relevant skills for our research — it’s highly recommended.
 2. **MUST** attend weekly lab meeting on Wednesday afternoon. 
 3. If you are from a different department, we encourage you to review the suggested [course plan](https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&id=5997&serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c) to help build a solid foundation in finance.
-4. Email me! ✉️ [hwteng@nycu.edu.tw](mailto:hwteng@nycu.edu.tw)
+4. Email me with your transcript, statement of purpose, and resume or CV! ✉️ [hwteng@nycu.edu.tw](mailto:hwteng@nycu.edu.tw)
 
 
 ---
