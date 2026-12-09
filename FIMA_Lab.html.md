@@ -22,9 +22,9 @@ We build credit-scoring and default-prediction models that keep machine-learning
 
 **Current research**
 
-- 🚀 A transparent scorecard when profit and cost matter
-- 🚀 Graph neural networks
-- 🚀 Credit scoring and fraud detection
+💡 A transparent scorecard when profit and cost matter<br>
+💡 Graph neural networks<br>
+💡 Credit scoring and fraud detection<br>
 
 🎤 Talk: "Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring", [Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng), European Central Bank, Frankfurt, 30 November 2026 · [slides (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)
 
@@ -34,8 +34,8 @@ We forecast stock returns, earnings and Bitcoin volatility from market data and 
 
 **Current research**
 
-- 🚀 Return, volatility, and variance forecasts
-- 🚀 Accuracy versus profit in trading and portfolio management
+💡 Return, volatility, and variance forecasts<br>
+💡 Accuracy versus profit in trading and portfolio management<br>
 
 ### 3. **Financial Market Risk Management**
 
@@ -43,9 +43,9 @@ We measure tail risk, Value-at-Risk and expected shortfall, for Basel capital, a
 
 **Current research**
 
-- 🚀 VaR and expected shortfall
-- 🚀 Resilience of the semiconductor supply chain
-- 🚀 An early warning system for the financial markets
+💡 VaR and expected shortfall<br>
+💡 Resilience of the semiconductor supply chain<br>
+💡 An early warning system for the financial markets<br>
 
 ### 4. **Financial Derivatives Pricing**
 
@@ -53,8 +53,8 @@ We design faster, more accurate Monte Carlo methods to price and hedge options, 
 
 **Current research**
 
-- 🚀 Pricing non-existent options from existing options
-- 🚀 Pricing kernels among markets
+💡 Pricing non-existent options from existing options<br>
+💡 Pricing kernels among markets<br>
 
 📚 Our publications: [Publications](https://venteng.github.io/Publication.html)
 

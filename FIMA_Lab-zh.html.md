@@ -22,9 +22,9 @@ Finance ∙ Intelligence ∙ Math ∙ Analytics
 
 **目前研究主題**
 
-- 🚀 兼顧獲利與成本的透明信用評分卡
-- 🚀 圖神經網路
-- 🚀 信用評分與詐欺偵測
+💡 兼顧獲利與成本的透明信用評分卡<br>
+💡 圖神經網路<br>
+💡 信用評分與詐欺偵測<br>
 
 🎤 演講：〈Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring〉，[Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng)，歐洲中央銀行，法蘭克福，2026 年 11 月 30 日 · [投影片 (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)
 
@@ -34,8 +34,8 @@ Finance ∙ Intelligence ∙ Math ∙ Analytics
 
 **目前研究主題**
 
-- 🚀 報酬、波動度與變異數預測
-- 🚀 交易與投資組合管理中的準確度與獲利
+💡 報酬、波動度與變異數預測<br>
+💡 交易與投資組合管理中的準確度與獲利<br>
 
 ### 3. **金融市場風險管理**
 
@@ -43,9 +43,9 @@ Finance ∙ Intelligence ∙ Math ∙ Analytics
 
 **目前研究主題**
 
-- 🚀 風險值（VaR）與預期損失（ES）
-- 🚀 半導體供應鏈的韌性
-- 🚀 金融市場預警系統
+💡 風險值（VaR）與預期損失（ES）<br>
+💡 半導體供應鏈的韌性<br>
+💡 金融市場預警系統<br>
 
 ### 4. **衍生性金融商品定價**
 
@@ -53,8 +53,8 @@ Finance ∙ Intelligence ∙ Math ∙ Analytics
 
 **目前研究主題**
 
-- 🚀 由現有選擇權為不存在的選擇權定價
-- 🚀 跨市場的定價核（pricing kernel）
+💡 由現有選擇權為不存在的選擇權定價<br>
+💡 跨市場的定價核（pricing kernel）<br>
 
 📚 研究成果：[論文列表](https://venteng.github.io/Publication.html)
 
