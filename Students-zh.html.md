@@ -75,10 +75,10 @@ title: 實驗室成員
    《重新設計太陽能契約以釋放長期 ESG 投資潛力》
 11. 林威承 — 工業工程與管理學系 碩士，2024 年 12 月，與[林春成教授](https://cclin321.iem.nycu.edu.tw/林春成)共同指導<br>
     《以粒子群優化法求解用於加密貨幣指數追蹤之基數限制投資組合最佳化問題》<br>
-    ⭐ 林春成等（2026），*Computational Economics*（即將刊出）
+    ⭐ [林春成等（2026），*Computational Economics*](https://venteng.github.io/papers/lin2025cardinality-AAM.pdf)，已接受
 12. 陳彥廷 — 資訊管理與財務金融學系 碩士，2024 年 7 月<br>
     《探索比特幣報酬的多方面驅動因素分析》<br>
-    ⭐ 鄧惠文等（2026），*International Review of Economics and Finance*（即將刊出）
+    ⭐ [鄧惠文等（2026），*International Review of Economics and Finance*](https://venteng.github.io/papers/chen2025why-AAM.pdf)，已接受
 13. [鄭翔澧](https://www.linkedin.com/in/siang-li-jheng-bb3103334/) — 資訊管理與財務金融學系 碩士，2024 年 7 月<br>
     《臺灣高市值產業的金融風險指標》
 14. 吳旻修 — 資訊管理與財務金融學系 碩士，2024 年 7 月<br>

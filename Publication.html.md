@@ -16,8 +16,8 @@ title: Publications
 
 ## Refereed Academic Journal Articles (29)
 
-1. **Teng, Huei-Wen**, Yen-Ting Chen, and Yen-Chang Lee (2026): "Interpretable Feature Selection for Bitcoin Return Forecasting," *International Review of Economics and Finance*.
-1. Lin, Chun-Cheng, Wei-Cheng Lin, Yen-Ming Huang, and **Huei-Wen Teng** (2026): "Cardinality-Constrained Portfolio Optimization for Cryptocurrency-Index-Tracking Exchange-Traded Funds Using a Black-Litterman Model with Machine Learning," *Computational Economics*.
+1. **Teng, Huei-Wen**, Yen-Ting Chen, and Yen-Chang Lee (2026): "Interpretable Feature Selection for Bitcoin Return Forecasting," *International Review of Economics and Finance*. Accepted. [[pdf]](https://venteng.github.io/papers/chen2025why-AAM.pdf)
+1. Lin, Chun-Cheng, Wei-Cheng Lin, Yen-Ming Huang, and **Huei-Wen Teng** (2026): "Cardinality-Constrained Portfolio Optimization for Cryptocurrency-Index-Tracking Exchange-Traded Funds Using a Black-Litterman Model with Machine Learning," *Computational Economics*. Accepted. [[pdf]](https://venteng.github.io/papers/lin2025cardinality-AAM.pdf)
 1. **Teng, Huei-Wen**, and Han-Yi Chiou (2026): "Forecasting Intraday Bitcoin Volatility: Do Financial News Embeddings Add Value Beyond Market Microstructure?" [*Finance Research Letters*](https://doi.org/10.1016/j.frl.2026.110976), 114, 110976. [[pdf]](https://venteng.github.io/papers/teng2026forecasting-AAM.pdf)
 1. Chen, Hung-Yin, Henghsiu Tsai, PingHan Chen, and **Huei-Wen Teng** (2026): "AI Act compliance in credit scoring: reconciling interpretability and accuracy via quadratic terms and powershap," [*Applied Economics Letters*](https://doi.org/10.1080/13504851.2026.2710263), 1–7.
 1. **Teng, Huei-Wen**, Yu-Chuan Shih, and Ming-Hsuan Kang (2026): "Qualitative insights meet quantitative forecasts with GPT-4o mini for Taiwan earnings prediction," *Journal of the Chinese Statistical Association*, 64, 417–450. [[pdf]](https://venteng.github.io/papers/teng2026qualitative-AAM.pdf)
