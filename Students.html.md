@@ -74,9 +74,11 @@ title: Lab Members
 10. [Po-Hsien Wu (Howard)](https://www.linkedin.com/in/%E6%9F%8F%E8%B3%A2-%E5%90%B3-b1298a325/) — M.S., Information Management and Finance, Jun 2025<br>
    *Redesigning Solar Contracts to Unlock Long-Term ESG Investment*
 11. Wei-Cheng Lin — M.S., Industrial Engineering and Management, Dec 2024, co-advised with [Prof. Chun-Cheng Lin](https://cclin321.iem.nycu.edu.tw/林春成)<br>
-    *Particle Swarm Optimization for Cardinality-Constrained Portfolio Optimization in Cryptocurrency Index Tracking*
+    *Particle Swarm Optimization for Cardinality-Constrained Portfolio Optimization in Cryptocurrency Index Tracking*<br>
+    ⭐ Lin et al. (2026), *Computational Economics* (forthcoming)
 12. Yen-Ting Chen — M.S., Information Management and Finance, Jul 2024<br>
-    *Exploring Multifaceted Drivers for Bitcoin Return Analysis*
+    *Exploring Multifaceted Drivers for Bitcoin Return Analysis*<br>
+    ⭐ Teng et al. (2026), *International Review of Economics and Finance* (forthcoming)
 13. [Siang-Li Jheng](https://www.linkedin.com/in/siang-li-jheng-bb3103334/) — M.S., Information Management and Finance, Jul 2024<br>
     *Financial Risk Meters in Taiwan's High-Cap Sectors*
 14. Min-Hsiu Wu — M.S., Information Management and Finance, Jul 2024<br>
