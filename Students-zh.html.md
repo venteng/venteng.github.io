@@ -14,7 +14,8 @@ title: 實驗室成員
 
 ### 博士生
 
-1. 李彥璋 — 資訊管理與財務金融學系，2023 年 2 月起，與[俞明德教授](https://qf.site.nthu.edu.tw/p/405-1366-220485,c5738.php?Lang=zh-tw)（國立清華大學）共同指導
+1. 李彥璋 — 資訊管理與財務金融學系，2023 年 2 月起，與[俞明德教授](https://qf.site.nthu.edu.tw/p/405-1366-220485,c5738.php?Lang=zh-tw)（國立清華大學）共同指導<br>
+   ⭐ [鄧惠文等（2026），*International Review of Economics and Finance*](https://venteng.github.io/papers/chen2025why-AAM.pdf)，已接受
 2. 張哲睿 — 資訊管理與財務金融學系，2026 年 2 月起
 
 ### 碩士生
