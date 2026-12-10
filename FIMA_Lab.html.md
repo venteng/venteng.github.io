@@ -55,8 +55,7 @@ We design faster, more accurate Monte Carlo methods to price and hedge options, 
 
 💡 Pricing non-existent options from existing options<br>
 💡 Pricing kernels among markets<br>
-💡 Mortality modeling<br>
-💡 Lapse modeling<br>
+💡 Modeling in insurance: Mortality and lapse modeling<br>
 
 📚 Our publications: [Publications](https://venteng.github.io/Publication.html)
 

@@ -55,8 +55,7 @@ Finance ∙ Intelligence ∙ Math ∙ Analytics
 
 💡 由現有選擇權為不存在的選擇權定價<br>
 💡 跨市場的定價核（pricing kernel）<br>
-💡 死亡率建模<br>
-💡 解約率建模<br>
+💡 保險建模：死亡率與解約率建模<br>
 
 📚 研究成果：[論文列表](https://venteng.github.io/Publication.html)
 
