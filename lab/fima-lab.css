@@ -19,16 +19,16 @@
 .fl-stat span{font-size:.88rem;color:#555}
 .fl h3.sec{color:var(--green);margin:2.2rem 0 .4rem}
 .fl .lead{color:#555;margin:0 0 1.2rem}
-.fl-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
-.fl-card{background:#fff;border:1px solid #e3e9ef;border-radius:14px;padding:1.2rem 1.3rem;box-shadow:0 2px 8px rgba(21,87,153,.06);transition:transform .25s,box-shadow .25s}
+.fl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;width:min(1260px,96vw);margin-left:calc(50% - min(630px,48vw))}
+.fl-card{background:#fff;border:1px solid #e3e9ef;border-radius:14px;padding:1rem 1rem 1.1rem;box-shadow:0 2px 8px rgba(21,87,153,.06);transition:transform .25s,box-shadow .25s}
 .fl.js .fl-card{opacity:0;transform:translateY(18px)}
 .fl.js .fl-card.on{opacity:1;transform:none;transition:opacity .6s,transform .6s,box-shadow .25s}
 .fl-card:hover{box-shadow:0 10px 28px rgba(21,87,153,.16);transform:translateY(-3px)}
 .fl-card svg.viz{width:100%;height:auto;aspect-ratio:300/140;background:var(--soft);border-radius:10px;display:block}
 .fl-card p.cap{font-size:.8rem;color:#667;line-height:1.4;margin:.35rem 0 .8rem}
-.fl-card h4{margin:.1rem 0 .2rem;color:var(--ink);font-size:1.15rem}
+.fl-card h4{margin:.1rem 0 .2rem;color:var(--ink);font-size:1.08rem}
 .fl-card .q{font-style:italic;color:var(--green);margin:0 0 .6rem;font-size:.95rem}
-.fl-card p{font-size:.95rem;line-height:1.55;margin:.4rem 0}
+.fl-card p{font-size:.92rem;line-height:1.55;margin:.4rem 0}
 .fl-card .now{font-size:.92rem;margin:.6rem 0 0}
 .fl-card .now b{display:block;margin-bottom:.2rem;color:var(--ink)}
 .fl-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;counter-reset:s}
@@ -36,5 +36,6 @@
 .fl-step .ic{font-size:1.7rem;display:block;margin-bottom:.3rem}
 .fl-cta{margin:1.6rem 0 0;padding:1rem 1.2rem;border-radius:12px;background:linear-gradient(90deg,#eaf5ef,#e8f0f8);font-size:1rem}
 @keyframes fl-pop{from{transform:scale(.4) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
-@media (max-width:760px){.fl-grid{grid-template-columns:1fr}.fl-stats,.fl-steps{grid-template-columns:1fr 1fr}.fl-hero{padding:1.4rem 1.2rem}}
+@media (max-width:1000px){.fl-grid{width:auto;margin-left:0;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(280px,82%);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 .8rem}.fl-card{scroll-snap-align:start}.fl-card:hover{transform:none}}
+@media (max-width:760px){.fl-stats,.fl-steps{grid-template-columns:1fr 1fr}.fl-hero{padding:1.4rem 1.2rem}}
 @media (prefers-reduced-motion:reduce){.fl *{animation:none !important;transition:none !important}.fl-card{opacity:1;transform:none}}
