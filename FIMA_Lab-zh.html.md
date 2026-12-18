@@ -22,12 +22,6 @@ title: FIMA Lab
 <p class="intro">歡迎來到 FIMA Lab！本實驗室由鄧惠文教授於 2010 年創立，現設於國立陽明交通大學。我們結合統計、機器學習、財務工程與金融科技，將資料轉化為實用、有實證依據的答案。我們與世界各地的學者合作發表研究、培育學生，並與業界攜手解決實際問題。誠摯歡迎研究人員、同學與企業與我們聯繫。</p>
 <div class="fl-btns"><a href="#research">🔬 研究領域</a><a href="#join">🚀 加入我們</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div>
-<div class="fl-stats">
-<div class="fl-stat"><b data-n="2010" data-plain="1">2010</b><span>創立</span></div>
-<div class="fl-stat"><b data-n="29">29</b><span>篇期刊論文</span></div>
-<div class="fl-stat"><b data-n="47">47</b><span>篇指導碩士論文</span></div>
-<div class="fl-stat"><b data-n="17">17</b><span>件國科會計畫主持</span></div>
-</div>
 <h3 class="sec" id="research">我們的研究：四大領域</h3>
 <p class="lead">成員跨領域合作。每張圖都以模擬資料，即時重現我們的一項研究成果。</p>
 <div class="fl-grid">

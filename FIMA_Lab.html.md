@@ -22,12 +22,6 @@ title: FIMA Lab
 <p class="intro">Welcome to FIMA Lab. Founded by Prof. Huei-Wen Teng in 2010 and now based at National Yang Ming Chiao Tung University, Taiwan, we bring together statistics, machine learning, financial engineering, and FinTech to turn data into practical, evidence-based answers. We publish with collaborators around the world, mentor students, and work with industry on real problems. Researchers, students, and companies are all welcome.</p>
 <div class="fl-btns"><a href="#research">🔬 Our research</a><a href="#join">🚀 Join us</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div>
-<div class="fl-stats">
-<div class="fl-stat"><b data-n="2010" data-plain="1">2010</b><span>founded</span></div>
-<div class="fl-stat"><b data-n="29">29</b><span>refereed journal articles</span></div>
-<div class="fl-stat"><b data-n="47">47</b><span>master's theses supervised</span></div>
-<div class="fl-stat"><b data-n="17">17</b><span>NSTC projects as PI</span></div>
-</div>
 <h3 class="sec" id="research">Our research, in four pillars</h3>
 <p class="lead">Lab members collaborate across them. Each picture replays one of our results, live, on simulated data.</p>
 <div class="fl-grid">
