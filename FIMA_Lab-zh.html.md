@@ -59,7 +59,14 @@ title: FIMA Lab
 <div class="now"><b>目前研究主題</b>💡 由現有選擇權為不存在的選擇權定價<br>💡 跨市場的定價核（pricing kernel）<br>💡 保險建模：死亡率與解約率建模</div>
 </div>
 </div>
-<p class="fl-cta">🤝 <b>業界夥伴：</b>帶著您的問題來找我們——信用評分、投資組合管理、加密資產風險或衍生性金融商品避險。</p>
+<h3 class="sec" id="industry">業界夥伴？帶著您的問題來找我們！</h3>
+<ul class="fl-join">
+<li><span class="ic">💳</span><span><b>信用評分：</b>透明、同時算進獲利的評分卡。</span></li>
+<li><span class="ic">📊</span><span><b>投資組合管理：</b>從價格、新聞與財務報表預測，再化為投資組合。</span></li>
+<li><span class="ic">🪙</span><span><b>加密資產風險：</b>巴塞爾規範下的尾端風險、風險值與預期損失。</span></li>
+<li><span class="ic">🛡️</span><span><b>衍生性金融商品避險：</b>快速、準確的蒙地卡羅定價與避險。</span></li>
+<li><span class="ic">✉️</span><span>歡迎來信洽談：<a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
+</ul>
 <h3 class="sec" id="join">想加入我們？一起創造影響力！</h3>
 <ul class="fl-join">
 <li><span class="ic">📘</span><span>建議您修習我的 <i>Machine Learning &amp; FinTech</i> 課程，培養研究所需的能力。</span></li>

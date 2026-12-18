@@ -59,7 +59,14 @@ title: FIMA Lab
 <div class="now"><b>Current research</b>💡 Pricing non-existent options from existing options<br>💡 Pricing kernels among markets<br>💡 Modeling in insurance: Mortality and lapse modeling</div>
 </div>
 </div>
-<p class="fl-cta">🤝 <b>Industry partners:</b> bring us a problem in credit scoring, portfolio management, crypto-asset risk, or derivatives hedging.</p>
+<h3 class="sec" id="industry">Industry partners? Bring us a problem.</h3>
+<ul class="fl-join">
+<li><span class="ic">💳</span><span><b>Credit scoring:</b> transparent scorecards that also count the profit.</span></li>
+<li><span class="ic">📊</span><span><b>Portfolio management:</b> forecasts from prices, news and statements, turned into portfolios.</span></li>
+<li><span class="ic">🪙</span><span><b>Crypto-asset risk:</b> tail risk, Value-at-Risk and Expected Shortfall under the Basel rules.</span></li>
+<li><span class="ic">🛡️</span><span><b>Derivatives hedging:</b> fast, accurate Monte Carlo pricing and hedging.</span></li>
+<li><span class="ic">✉️</span><span>Write to us: <a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
+</ul>
 <h3 class="sec" id="join">Interested in joining? Let’s make an impact together!</h3>
 <ul class="fl-join">
 <li><span class="ic">📘</span><span>Take my <i>Machine Learning &amp; FinTech</i> course. It builds the skills our research uses; highly recommended.</span></li>
