@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <title>FIMA Lab</title>
+  <rect x="4.5" y="4.5" width="91" height="91" fill="#FFFFFF" stroke="#092141" stroke-width="9"/>
+  <polygon points="91,9 91,91 9,91" fill="#365E85"/>
+  <line x1="7" y1="93" x2="93" y2="7" stroke="#092141" stroke-width="7"/>
+  <line x1="44" y1="56" x2="93" y2="93" stroke="#092141" stroke-width="7"/>
+</svg>

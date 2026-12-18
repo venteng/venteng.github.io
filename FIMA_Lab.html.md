@@ -8,64 +8,75 @@ title: FIMA Lab
 <style>.page-header{padding-top:3.75rem !important;}</style>
 <!-- topbar:end -->
 
-# FIMA Lab
+<div class="fl">
+<link rel="stylesheet" href="/lab/fima-lab.css">
+<div class="fl-hero">
+<canvas id="fl-mc" aria-hidden="true"></canvas>
+<div class="in">
+<img class="logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab logo">
+<div>
+<h2>Data in. Honest answers out.</h2>
+<p class="quip">We simulate ten thousand futures before lunch, then pick the honest one.</p>
+</div>
+</div>
+<p class="intro">Welcome to FIMA Lab. Founded by Prof. Huei-Wen Teng in 2010 and now based at National Yang Ming Chiao Tung University, Taiwan, we bring together statistics, machine learning, financial engineering, and FinTech to turn data into practical, evidence-based answers. We publish with collaborators around the world, mentor students, and work with industry on real problems. Researchers, students, and companies are all welcome.</p>
+<div class="fl-btns"><a href="#research">🔬 Our research</a><a href="#join">🚀 Join us</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
+</div>
+<div class="fl-stats">
+<div class="fl-stat"><b data-n="2010" data-plain="1">2010</b><span>founded</span></div>
+<div class="fl-stat"><b data-n="29">29</b><span>refereed journal articles</span></div>
+<div class="fl-stat"><b data-n="47">47</b><span>master's theses supervised</span></div>
+<div class="fl-stat"><b data-n="17">17</b><span>NSTC projects as PI</span></div>
+</div>
+<h3 class="sec" id="research">Our research, in four pillars</h3>
+<p class="lead">Lab members collaborate across them. Each picture replays one of our results, live, on simulated data.</p>
+<div class="fl-grid">
+<div class="fl-card">
+<svg class="viz" id="fl-v1" viewBox="0 0 300 140" role="img" aria-label="the approval cutoff moves from the most accurate point to the most profitable one. Dot size = loan size; red = default."></svg>
+<p class="cap">Live: the approval cutoff moves from the most accurate point to the most profitable one. Dot size = loan size; red = default.</p>
+<h4>1. Explainable AI &amp; FinTech</h4>
+<p class="q">Black boxes belong in magic shows, not in banks.</p>
+<p>Banks want models that win; regulators want models that explain. We deliver both. Our transparent credit scorecards rival XGBoost while every decision stays readable, ready for the EU AI Act. We also train models to maximize the lender’s profit, not just accuracy, with a cost for each borrower. Lenders keep the profit; borrowers get a reason.</p>
+<div class="now"><b>Current research</b>💡 A transparent scorecard when profit and cost matter<br>💡 Graph neural networks<br>💡 Credit scoring and fraud detection</div>
+<p class="now">🎤 Talk: "Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring", <a href="https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng">Digital Finance for Supervision</a>, European Central Bank, Frankfurt, 30 November 2026 · <a href="https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf">slides (pdf)</a></p>
+</div>
+<div class="fl-card">
+<svg class="viz" id="fl-v2" viewBox="0 0 300 140" role="img" aria-label="30-minute Bitcoin volatility. When news 📰 breaks, the green forecast reads it; the blue one sees only market data."></svg>
+<p class="cap">Live: 30-minute Bitcoin volatility. When news 📰 breaks, the green forecast reads it; the blue one sees only market data.</p>
+<h4>2. Trading &amp; Portfolio Management</h4>
+<p class="q">We forecast Bitcoin. Bitcoin does not always listen.</p>
+<p>Markets speak in prices, news and financial statements. We listen to all three. Our neural networks read financial news to forecast Bitcoin volatility every 30 minutes; GPT-4o mini turns financial statements into written reports that sharpen earnings forecasts. Cutting noisy signals lifted a Bitcoin strategy’s Sharpe ratio from 1.12 to 1.50. Then we turn forecasts into portfolios: risk parity and crypto index tracking.</p>
+<div class="now"><b>Current research</b>💡 Return, volatility, and variance forecasts<br>💡 Accuracy versus profit in trading and portfolio management</div>
+</div>
+<div class="fl-card">
+<svg class="viz" id="fl-v3" viewBox="0 0 300 140" role="img" aria-label="daily Bitcoin returns with sudden jumps (orange). The red line is the 99% Value-at-Risk; it widens right after a jump. Circles = losses beyond it."></svg>
+<p class="cap">Live: daily Bitcoin returns with sudden jumps (orange). The red line is the 99% Value-at-Risk; it widens right after a jump. Circles = losses beyond it.</p>
+<h4>3. Financial Market Risk Management</h4>
+<p class="q">We study the tails, so you can sleep at night.</p>
+<p>In a crash, the average does not matter; the tail does. We measure how much a bank can lose on a one-in-a-hundred bad day, with Value-at-Risk and Expected Shortfall, as the Basel rules require. For Bitcoin, our model with stochastic volatility and jumps forecasts tail risk better than GARCH-type benchmarks. Our importance sampling computes tail losses faster. We also map the risks and rules of digital assets.</p>
+<div class="now"><b>Current research</b>💡 VaR and expected shortfall<br>💡 Resilience of the semiconductor supply chain<br>💡 An early warning system for the financial markets</div>
+</div>
+<div class="fl-card">
+<svg class="viz" id="fl-v4" viewBox="0 0 300 140" role="img" aria-label="pricing a far out-of-the-money option. Plain Monte Carlo rarely reaches the strike; importance sampling steers paths there, then reweights them. Same cost, a much smaller error."></svg>
+<p class="cap">Live: pricing a far out-of-the-money option. Plain Monte Carlo rarely reaches the strike; importance sampling steers paths there, then reweights them. Same cost, a much smaller error.</p>
+<h4>4. Financial Derivatives Pricing</h4>
+<p class="q">Pricing options, one random path at a time.</p>
+<p>An option’s price is an average over thousands of possible futures. We make that average faster and sharper. Our importance sampling steers simulation toward the rare paths that matter; our unbiased Greeks measure risk even when payoffs jump; our stochastic-volatility models hedge Bitcoin options on Deribit. Fast enough for a trading desk, rigorous enough for a referee.</p>
+<div class="now"><b>Current research</b>💡 Pricing non-existent options from existing options<br>💡 Pricing kernels among markets<br>💡 Modeling in insurance: Mortality and lapse modeling</div>
+</div>
+</div>
+<p style="margin-top:1.2rem">📚 Our publications: <a href="https://venteng.github.io/Publication.html">Publications</a></p>
+<h3 class="sec" id="join">Interested in joining? Let’s make an impact together!</h3>
+<div class="fl-steps">
+<div class="fl-step"><span class="ic">📘</span>Take my <i>Machine Learning &amp; FinTech</i> course. It builds the skills our research uses; highly recommended.</div>
+<div class="fl-step"><span class="ic">🗓️</span>You <b>MUST</b> attend the weekly lab meeting, Wednesday afternoon. Bring questions; snacks are likely.</div>
+<div class="fl-step"><span class="ic">🧭</span>From another department? Review the suggested <a href="https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&amp;id=5997&amp;serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c">course plan</a> for a solid base in finance.</div>
+<div class="fl-step"><span class="ic">✉️</span>Email me your transcript, statement of purpose, and CV: <a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></div>
+</div>
+<p class="fl-cta">🤝 <b>Industry partners:</b> bring us a problem in credit scoring, portfolio management, crypto-asset risk, or derivatives hedging.</p>
+</div>
 
-Finance ∙ Intelligence ∙ Math ∙ Analytics
-
-Welcome to FIMA Lab. Founded by Prof. Huei-Wen Teng in 2010 and now based at National Yang Ming Chiao Tung University, Taiwan, we bring together statistics, machine learning, financial engineering, and FinTech to turn data into practical, evidence-based answers. We publish with collaborators around the world, mentor students, and work with industry on real problems. Researchers, students, and companies are all welcome. Get in touch at [hwteng@nycu.edu.tw](mailto:hwteng@nycu.edu.tw).
-
-Our research spans four pillars, and lab members collaborate across them.
-
-### 1. **Explainable AI & FinTech**
-
-We build credit-scoring and default-prediction models that keep machine-learning accuracy yet stay transparent for banks and regulators. Related work: interpretable cluster-then-predict credit scoring ([IRFA 2024](https://doi.org/10.1016/j.irfa.2023.103005)), AI Act–compliant scoring ([AEL 2026](https://doi.org/10.1080/13504851.2026.2710263)), and US bank-failure prediction ([AEL 2024](https://doi.org/10.1080/13504851.2023.2186353)).
-
-**Current research**
-
-💡 A transparent scorecard when profit and cost matter<br>
-💡 Graph neural networks<br>
-💡 Credit scoring and fraud detection<br>
-
-🎤 Talk: "Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring", [Digital Finance for Supervision](https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng), European Central Bank, Frankfurt, 30 November 2026 · [slides (pdf)](https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf)
-
-### 2. **Trading & Portfolio Management**
-
-We forecast stock returns, earnings and Bitcoin volatility from market data and text, and build portfolios on those forecasts. Related work: news embeddings for intraday Bitcoin volatility ([FRL 2026](https://doi.org/10.1016/j.frl.2026.110976)), GPT-4o mini for Taiwan earnings ([JCSA 2026](https://venteng.github.io/papers/teng2026qualitative-AAM.pdf)), and risk-parity strategies with risk factors ([Journal of Risk 2025](https://doi.org/10.21314/JOR.2025.006)).
-
-**Current research**
-
-💡 Return, volatility, and variance forecasts<br>
-💡 Accuracy versus profit in trading and portfolio management<br>
-
-### 3. **Financial Market Risk Management**
-
-We measure tail risk, Value-at-Risk and expected shortfall, for Basel capital, and study how digital assets are regulated. Related work: Bitcoin tail risk under Basel ([FRL 2025](https://doi.org/10.1016/j.frl.2025.108528)), digital-asset risks and regulation ([Financial Innovation 2026](https://doi.org/10.1186/s40854-025-00848-y)), and importance sampling for portfolio risk ([Computational Economics 2023](https://doi.org/10.1007/s10614-022-10294-y)).
-
-**Current research**
-
-💡 VaR and expected shortfall<br>
-💡 Resilience of the semiconductor supply chain<br>
-💡 An early warning system for the financial markets<br>
-
-### 4. **Financial Derivatives Pricing**
-
-We design faster, more accurate Monte Carlo methods to price and hedge options, including cryptocurrency options. Related work: unbiased Greeks ([Finance and Stochastics 2011](https://doi.org/10.1007/s00780-010-0137-5)), optimal importance sampling ([Quantitative Finance 2016](https://doi.org/10.1080/14697688.2015.1136077)), and stochastic-volatility hedging of Deribit BTC options ([Journal of Futures and Options 2023](https://doi.org/10.2139/ssrn.4271856)).
-
-**Current research**
-
-💡 Pricing non-existent options from existing options<br>
-💡 Pricing kernels among markets<br>
-💡 Modeling in insurance: Mortality and lapse modeling<br>
-
-📚 Our publications: [Publications](https://venteng.github.io/Publication.html)
-
-## Interested in Joining? Let’s Make an Impact Together!
-
-1. Enrolling in my *Machine Learning & FinTech* course is a great way to build relevant skills for our research — it’s highly recommended.
-2. **MUST** attend weekly lab meeting on Wednesday afternoon. 
-3. If you are from a different department, we encourage you to review the suggested [course plan](https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&id=5997&serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c) to help build a solid foundation in finance.
-4. Email me with your transcript, statement of purpose, and resume or CV! ✉️ [hwteng@nycu.edu.tw](mailto:hwteng@nycu.edu.tw)
-
+<script src="/lab/fima-lab.js"></script>
 
 ---
 

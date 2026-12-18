@@ -1,0 +1,40 @@
+/* FIMA Lab page (FIMA_Lab.html, FIMA_Lab-zh.html). Written 2026-12-18. */
+.fl{--blue:#155799;--green:#159957;--steel:#365E85;--ink:#2b3a4a;--soft:#f3f7fa;}
+.fl *{box-sizing:border-box}
+.fl-hero{position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(120deg,#0f2f4f,#155799 55%,#159957);color:#fff;padding:2.2rem 2rem 2rem;margin:0 0 2rem}
+.fl-hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.fl-hero .in{position:relative;display:flex;gap:1.6rem;align-items:center;flex-wrap:wrap}
+.fl-hero img.logo{width:104px;height:104px;border-radius:14px;background:#fff;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.3);animation:fl-pop .9s cubic-bezier(.2,1.4,.4,1) both}
+.fl-hero h2{color:#fff;margin:0 0 .3rem;font-size:2rem;border:0}
+.fl-hero .tag{font-size:1.05rem;opacity:.95;margin:0}
+.fl-hero .quip{font-style:italic;opacity:.85;margin:.35rem 0 0}
+.fl-hero p.intro{position:relative;margin:1.2rem 0 1rem;line-height:1.6;max-width:46rem}
+.fl-hero a{color:#fff;text-decoration:underline}
+.fl-btns{position:relative;display:flex;gap:.6rem;flex-wrap:wrap}
+.fl-btns a{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);color:#fff;padding:.45rem .95rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;transition:background .2s}
+.fl-btns a:hover{background:rgba(255,255,255,.32);text-decoration:none}
+.fl-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:0 0 2.4rem}
+.fl-stat{background:var(--soft);border-radius:12px;padding:1rem;text-align:center}
+.fl-stat b{display:block;font-size:2rem;color:var(--blue);line-height:1.1}
+.fl-stat span{font-size:.88rem;color:#555}
+.fl h3.sec{color:var(--green);margin:2.2rem 0 .4rem}
+.fl .lead{color:#555;margin:0 0 1.2rem}
+.fl-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.fl-card{background:#fff;border:1px solid #e3e9ef;border-radius:14px;padding:1.2rem 1.3rem;box-shadow:0 2px 8px rgba(21,87,153,.06);transition:transform .25s,box-shadow .25s}
+.fl.js .fl-card{opacity:0;transform:translateY(18px)}
+.fl.js .fl-card.on{opacity:1;transform:none;transition:opacity .6s,transform .6s,box-shadow .25s}
+.fl-card:hover{box-shadow:0 10px 28px rgba(21,87,153,.16);transform:translateY(-3px)}
+.fl-card svg.viz{width:100%;height:auto;aspect-ratio:300/140;background:var(--soft);border-radius:10px;display:block}
+.fl-card p.cap{font-size:.8rem;color:#667;line-height:1.4;margin:.35rem 0 .8rem}
+.fl-card h4{margin:.1rem 0 .2rem;color:var(--ink);font-size:1.15rem}
+.fl-card .q{font-style:italic;color:var(--green);margin:0 0 .6rem;font-size:.95rem}
+.fl-card p{font-size:.95rem;line-height:1.55;margin:.4rem 0}
+.fl-card .now{font-size:.92rem;margin:.6rem 0 0}
+.fl-card .now b{display:block;margin-bottom:.2rem;color:var(--ink)}
+.fl-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;counter-reset:s}
+.fl-step{background:var(--soft);border-radius:12px;padding:1rem;font-size:.93rem;line-height:1.5;position:relative}
+.fl-step .ic{font-size:1.7rem;display:block;margin-bottom:.3rem}
+.fl-cta{margin:1.6rem 0 0;padding:1rem 1.2rem;border-radius:12px;background:linear-gradient(90deg,#eaf5ef,#e8f0f8);font-size:1rem}
+@keyframes fl-pop{from{transform:scale(.4) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:760px){.fl-grid{grid-template-columns:1fr}.fl-stats,.fl-steps{grid-template-columns:1fr 1fr}.fl-hero{padding:1.4rem 1.2rem}}
+@media (prefers-reduced-motion:reduce){.fl *{animation:none !important;transition:none !important}.fl-card{opacity:1;transform:none}}
