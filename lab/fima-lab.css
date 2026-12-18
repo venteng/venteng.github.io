@@ -19,7 +19,8 @@
 .fl-stat span{font-size:.88rem;color:#555}
 .fl h3.sec{color:var(--green);margin:2.2rem 0 .4rem}
 .fl .lead{color:#555;margin:0 0 1.2rem}
-.fl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;width:min(1260px,96vw);margin-left:calc(50% - min(630px,48vw))}
+.fl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;width:min(1140px,96vw);margin-left:calc(50% - min(570px,48vw))}
+.fl-card p.k{margin:.2rem 0 0;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#159957}
 .fl-card{background:#fff;border:1px solid #e3e9ef;border-radius:14px;padding:1rem 1rem 1.1rem;box-shadow:0 2px 8px rgba(21,87,153,.06);transition:transform .25s,box-shadow .25s}
 .fl.js .fl-card{opacity:0;transform:translateY(18px)}
 .fl.js .fl-card.on{opacity:1;transform:none;transition:opacity .6s,transform .6s,box-shadow .25s}

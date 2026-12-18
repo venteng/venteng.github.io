@@ -1,7 +1,7 @@
 /* FIMA Lab page (FIMA_Lab.html, FIMA_Lab-zh.html). Written 2026-12-18.
    Each card animates one of the lab's own results, on simulated data:
    1 credit: profit, not accuracy (approval cutoff)      2 trading: news-aware Bitcoin volatility
-   3 risk: Bitcoin tail risk with jumps (SVCJ), VaR 99%  4 derivatives: importance sampling */
+   3 risk and derivatives: importance sampling (fl-v4); the fl-v3 chart is unused since 2026-12-18 (three pillars) */
 (function(){
 var root=document.querySelector('.fl');if(!root)return;
 var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -15,21 +15,50 @@ function txt(parent,x,y,s,a){a=a||{};a.x=x;a.y=y;a['font-family']='sans-serif';i
 function clear(g){while(g.firstChild)g.removeChild(g.firstChild);}
 function pts(a){return a.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' ');}
 
-/* hero: Monte Carlo paths of a geometric Brownian motion */
+/* hero: the lab's Monte Carlo engine. Price paths with stochastic volatility and jumps (SVCJ-like,
+   as in the Bitcoin tail-risk paper) run left to right; each finished path, with 39 unseen ones,
+   drops its return into the histogram on the right. The worst 1% (orange) sets the VaR 99% line.
+   The counter restarts after ten thousand futures, as the quip promises. Paths that end beyond VaR turn orange. */
 var c=document.getElementById('fl-mc');
-if(c&&c.getContext){var x=c.getContext('2d'),W,H,paths=[],hr=Math.random;
+if(c&&c.getContext){var x=c.getContext('2d'),W,H,hr=rng(20261218),N=110,NB=40,LO=-0.45,HI=0.35,
+bins=[],done=0,live=[],gone=[],vis=true,lastQ=null;
 function size(){W=c.width=c.offsetWidth*2;H=c.height=c.offsetHeight*2;}
 size();window.addEventListener('resize',size);
-function np(){return {t:0,pts:[[0,H*0.62]],hue:hr()<.5?'255,255,255':'140,230,190'};}
-for(var i=0;i<14;i++){paths.push(np());paths[i].t=-i*12;}
-function step(){x.clearRect(0,0,W,H);
-for(var k=0;k<paths.length;k++){var p=paths[k];p.t++;
-if(p.t>0){var last=p.pts[p.pts.length-1];p.pts.push([last[0]+W/220,last[1]*Math.exp(-0.0002+0.018*nrm(hr))]);}
-if(p.pts[p.pts.length-1][0]>W){paths[k]=np();continue;}
-x.beginPath();x.strokeStyle='rgba('+p.hue+',0.55)';x.lineWidth=2;
-for(var j=0;j<p.pts.length;j++){if(j)x.lineTo(p.pts[j][0],p.pts[j][1]);else x.moveTo(p.pts[j][0],p.pts[j][1]);}x.stroke();}
-if(!still)requestAnimationFrame(step);}
-step();}
+function reset(){bins=[];for(var b=0;b<NB;b++)bins.push(0);done=0;}reset();
+function sim(keep){var h=0,lr=0,q=keep?[0]:null,j=keep?[]:null;
+for(var i=1;i<=N;i++){h=0.94*h+0.32*nrm(hr);var s=0.011*Math.exp(h/2),J=0;
+if(hr()<0.012)J=-0.07+0.05*nrm(hr);lr+=-0.5*s*s+s*nrm(hr)+J;
+if(keep){q.push(lr);if(J)j.push(i);}}
+return {q:q,j:j,lr:lr,t:0};}
+function bin(lr){var b=Math.floor((lr-LO)/(HI-LO)*NB);b=Math.max(0,Math.min(NB-1,b));bins[b]++;done++;}
+function q01(){var n=0,tot=done;if(tot<400)return null;for(var b=0;b<NB;b++){n+=bins[b];if(n>=0.01*tot)return LO+(b+1)*(HI-LO)/NB;}return null;}
+function PX(){return W*0.8;}
+function Y(lr){return H*0.46-lr*(H*0.40/(HI-LO))*1.6;}
+function Xi(i){return i/N*PX();}
+function line(p,n,al){x.beginPath();x.strokeStyle='rgba('+p.hue+','+al+')';x.lineWidth=2;
+for(var i=0;i<=n;i++){var y=Math.max(4,Math.min(H-4,Y(p.q[i])));if(i)x.lineTo(Xi(i),y);else x.moveTo(0,y);}x.stroke();
+x.fillStyle='rgba(255,179,71,'+Math.min(1,al*1.6)+')';p.j.forEach(function(i){if(i<=n){x.beginPath();x.arc(Xi(i),Y(p.q[i]),5,0,6.3);x.fill();}});}
+function newp(){var p=sim(true);p.hue=hr()<.5?'255,255,255':'140,230,190';return p;}
+function draw(){x.clearRect(0,0,W,H);
+gone.forEach(function(p){if(lastQ!==null&&p.lr<lastQ)p.hue='255,179,71';line(p,N,p.hue==='255,179,71'?0.5:0.22);});
+live.forEach(function(p){line(p,Math.min(N,p.t),0.8);});
+var mx=1;bins.forEach(function(v){if(v>mx)mx=v;});var q=q01(),bh=(Y(LO)-Y(HI))/NB,x0=PX()+W*0.02;
+for(var b=0;b<NB;b++){var lo=LO+b*(HI-LO)/NB,yb=Y(lo+(HI-LO)/NB),len=bins[b]/mx*(W-x0-W*0.02);
+if(yb<0||yb>H)continue;x.fillStyle=(q!==null&&lo<q)?'rgba(255,179,71,0.9)':'rgba(255,255,255,0.4)';x.fillRect(x0,yb+1,len,Math.max(1,bh-2));}
+if(q!==null){lastQ=q;var yq=Y(q);x.setLineDash([10,8]);x.strokeStyle='rgba(255,179,71,0.8)';x.lineWidth=2;x.beginPath();x.moveTo(PX()-W*0.04,yq);x.lineTo(W,yq);x.stroke();x.setLineDash([]);
+x.fillStyle='rgba(255,179,71,0.95)';x.font='bold 24px sans-serif';x.textAlign='right';x.fillText('VaR 99%',W-W*0.02,yq+30);}
+x.fillStyle='rgba(255,255,255,0.9)';x.font='bold 24px sans-serif';x.textAlign='right';
+x.fillText(done.toLocaleString('en-US')+T(' futures simulated',' 條未來路徑'),W-W*0.02,34);x.textAlign='left';}
+function step(){if(vis){
+if(done>=10000){reset();gone=[];}
+while(live.length<8&&hr()<0.2)live.push(newp());
+for(var k=live.length-1;k>=0;k--){var p=live[k];p.t+=1;
+if(p.t>N){bin(p.lr);for(var m=0;m<39;m++)bin(sim(false).lr);gone.push(p);if(gone.length>24)gone.shift();live.splice(k,1);}}
+draw();}
+requestAnimationFrame(step);}
+if(still){for(var s=0;s<5000;s++)bin(sim(false).lr);for(var g=0;g<20;g++)gone.push(newp());draw();}
+else{if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;}).observe(c);
+for(var s0=0;s0<1200;s0++)bin(sim(false).lr);step();}}
 
 /* one clock for the four cards; a card animates only while it is on screen */
 var tasks=[];
