@@ -38,7 +38,7 @@ title: FIMA Lab
 <svg class="viz" id="fl-v2" viewBox="0 0 300 140" role="img" aria-label="30-minute Bitcoin volatility. When news 📰 breaks, the green forecast reads it; the blue one sees only market data."></svg>
 <p class="cap">Live: 30-minute Bitcoin volatility. When news 📰 breaks, the green forecast reads it; the blue one sees only market data.</p>
 <h4>2. Trading &amp; Portfolio Management</h4>
-<p class="q">We forecast Bitcoin. Bitcoin does not always listen.</p>
+<p class="q">We forecast asset returns. Asset returns do not always listen.</p>
 <p>Markets speak in prices, news and financial statements. We listen to all three. Our neural networks read financial news to forecast Bitcoin volatility every 30 minutes; GPT-4o mini turns financial statements into written reports that sharpen earnings forecasts. Cutting noisy signals lifted a Bitcoin strategy’s Sharpe ratio from 1.12 to 1.50. Then we turn forecasts into portfolios: risk parity and crypto index tracking.</p>
 <div class="now"><b>Current research</b>💡 Return, volatility, and variance forecasts<br>💡 Accuracy versus profit in trading and portfolio management</div>
 </div>
@@ -54,7 +54,7 @@ title: FIMA Lab
 <svg class="viz" id="fl-v4" viewBox="0 0 300 140" role="img" aria-label="pricing a far out-of-the-money option. Plain Monte Carlo rarely reaches the strike; importance sampling steers paths there, then reweights them. Same cost, a much smaller error."></svg>
 <p class="cap">Live: pricing a far out-of-the-money option. Plain Monte Carlo rarely reaches the strike; importance sampling steers paths there, then reweights them. Same cost, a much smaller error.</p>
 <h4>4. Financial Derivatives Pricing</h4>
-<p class="q">Pricing options, one random path at a time.</p>
+<p class="q">Pricing and hedging options, one random path at a time.</p>
 <p>An option’s price is an average over thousands of possible futures. We make that average faster and sharper. Our importance sampling steers simulation toward the rare paths that matter; our unbiased Greeks measure risk even when payoffs jump; our stochastic-volatility models hedge Bitcoin options on Deribit. Fast enough for a trading desk, rigorous enough for a referee.</p>
 <div class="now"><b>Current research</b>💡 Pricing non-existent options from existing options<br>💡 Pricing kernels among markets<br>💡 Modeling in insurance: Mortality and lapse modeling</div>
 </div>
