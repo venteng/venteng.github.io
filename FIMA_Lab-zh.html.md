@@ -59,15 +59,15 @@ title: FIMA Lab
 <div class="now"><b>目前研究主題</b>💡 由現有選擇權為不存在的選擇權定價<br>💡 跨市場的定價核（pricing kernel）<br>💡 保險建模：死亡率與解約率建模</div>
 </div>
 </div>
-<p style="margin-top:1.2rem">📚 研究成果：<a href="https://venteng.github.io/Publication.html">論文列表</a></p>
-<h3 class="sec" id="join">想加入我們？一起創造影響力！</h3>
-<div class="fl-steps">
-<div class="fl-step"><span class="ic">📘</span>建議您修習我的 <i>Machine Learning &amp; FinTech</i> 課程，培養研究所需的能力。</div>
-<div class="fl-step"><span class="ic">🗓️</span><b>務必</b>參加每週三下午的實驗室會議。帶著問題來，點心通常有。</div>
-<div class="fl-step"><span class="ic">🧭</span>若您來自其他系所，建議參考<a href="https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&amp;id=5997&amp;serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c">修課規劃</a>，打好財務金融的基礎。</div>
-<div class="fl-step"><span class="ic">✉️</span>歡迎來信，並附上成績單、讀書計畫與履歷：<a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></div>
-</div>
 <p class="fl-cta">🤝 <b>業界夥伴：</b>帶著您的問題來找我們——信用評分、投資組合管理、加密資產風險或衍生性金融商品避險。</p>
+<h3 class="sec" id="join">想加入我們？一起創造影響力！</h3>
+<ul class="fl-join">
+<li><span class="ic">📘</span><span>建議您修習我的 <i>Machine Learning &amp; FinTech</i> 課程，培養研究所需的能力。</span></li>
+<li><span class="ic">🗓️</span><span><b>務必</b>參加每週三下午的實驗室會議。帶著問題來，點心通常有。</span></li>
+<li><span class="ic">🧭</span><span>若您來自其他系所，建議參考<a href="https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&amp;id=5997&amp;serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c">修課規劃</a>，打好財務金融的基礎。</span></li>
+<li><span class="ic">✉️</span><span>歡迎來信，並附上成績單、讀書計畫與履歷：<a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
+</ul>
+<p style="margin-top:1.2rem">📚 研究成果：<a href="https://venteng.github.io/Publication.html">論文列表</a></p>
 </div>
 
 <script src="/lab/fima-lab.js"></script>

@@ -34,7 +34,11 @@
 .fl-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;counter-reset:s}
 .fl-step{background:var(--soft);border-radius:12px;padding:1rem;font-size:.93rem;line-height:1.5;position:relative}
 .fl-step .ic{font-size:1.7rem;display:block;margin-bottom:.3rem}
-.fl-cta{margin:1.6rem 0 0;padding:1rem 1.2rem;border-radius:12px;background:linear-gradient(90deg,#eaf5ef,#e8f0f8);font-size:1rem}
+.fl-join{list-style:none;margin:0;padding:1.1rem 1.4rem;background:var(--soft);border-radius:14px}
+.fl-join li{display:flex;gap:.8rem;align-items:flex-start;padding:.55rem 0;line-height:1.55;margin:0}
+.fl-join li+li{border-top:1px solid #e1e8ee}
+.fl-join .ic{font-size:1.45rem;line-height:1.1;flex:0 0 2rem;text-align:center}
+.fl-cta{margin:2rem 0 0;padding:1rem 1.2rem;border-radius:12px;background:linear-gradient(90deg,#eaf5ef,#e8f0f8);font-size:1rem}
 @keyframes fl-pop{from{transform:scale(.4) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
 @media (max-width:1000px){.fl-grid{width:auto;margin-left:0;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(280px,82%);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 .8rem}.fl-card{scroll-snap-align:start}.fl-card:hover{transform:none}}
 @media (max-width:760px){.fl-stats,.fl-steps{grid-template-columns:1fr 1fr}.fl-hero{padding:1.4rem 1.2rem}}
