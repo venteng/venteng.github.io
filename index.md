@@ -26,7 +26,7 @@ I am a Professor in the Department of Information Management and Finance at Nati
 
 ## Industry Collaboration
 
-**Bring me a problem** in credit scoring, portfolio management, crypto-asset risk, or derivatives hedging — ✉️ hwteng@nycu.edu.tw
+**Bring me a problem** in credit scoring, portfolio management, market risk, or derivatives hedging — ✉️ hwteng@nycu.edu.tw
 
 ## Academic Positions
 
