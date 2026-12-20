@@ -1,0 +1,53 @@
+/* Homepage (index.md, index-zh.html.md), style B "the lab". Written 2026-12-20.
+   Loaded after fima-lab.css; the wrapper is <div class="fl fh">, so the lab's cards, buttons and charts are reused.
+   The theme's own banner is hidden on these two pages: the hero below carries the name. */
+.page-header{display:none}
+body{overflow-x:clip;background:#f4f7fb}
+.main-content{background:#f4f7fb}
+.fl.fh{color:#25364a;font-size:1rem;line-height:1.6}
+.fh-hero{width:100vw;margin:-2rem 0 0 calc(50% - 50vw);background:linear-gradient(120deg,#0f2f4f,#155799 55%,#159957);color:#fff;padding:3.6rem 0 4.6rem}
+.fh-in{width:min(1040px,calc(100vw - 2.4rem));margin:0 auto}
+.fh-nav{display:flex;flex-wrap:wrap;gap:.2rem .3rem;align-items:center;font-size:.92rem;font-weight:600;margin:0 0 2rem}
+.fh-nav a{color:#fff;padding:.35rem .75rem;border-radius:999px;text-decoration:none}
+.fh-nav a:hover{background:rgba(255,255,255,.16);text-decoration:none}
+.fh-nav a.brand{display:flex;align-items:center;gap:.55rem;font-size:1.05rem;padding-left:0;margin-right:auto}
+.fh-nav a.brand:hover{background:none}
+.fh-nav img{width:34px;height:34px;border-radius:7px;background:#fff;padding:2px}
+.fh-hg{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:2.8rem;align-items:center}
+.fl.fh h1{color:#fff;font-size:2.9rem;font-weight:700;line-height:1.1;margin:0}
+.fl.fh h1 span{font-weight:400;font-size:1.9rem;margin-left:.25em;opacity:.92;white-space:nowrap}
+.fh-tag{font-size:1.3rem;font-style:italic;opacity:.93;margin:.6rem 0 1rem}
+.fh-bio{font-size:1.06rem;line-height:1.6;max-width:40em;margin:0 0 1.3rem}
+.fh-hero .fh-bio a{color:#fff;text-decoration:underline}
+.fh-ph{width:230px;height:230px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:5px solid rgba(255,255,255,.92);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.fh-body{width:min(1040px,calc(100vw - 2.4rem));margin-left:calc(50% - min(520px,50vw - 1.2rem))}
+/* .fl.fh in front: the theme sets margin-top:0 on every first child of the main column */
+.fl.fh .fh-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;margin-top:-2.6rem;position:relative}
+.fl.fh a.fl-card{display:block;color:inherit;text-decoration:none}
+.fh-cards .fl-card h4{margin-top:.75rem}
+.fh-cards .fl-card .q{margin-bottom:0}
+.fh-cta{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:center;margin:2rem 0 0;padding:1.2rem 1.5rem;border-radius:14px;background:linear-gradient(90deg,#e3f2ea,#dfeaf6);font-size:1.15rem;line-height:1.5}
+.fh-cta b{color:#0f2f4f}
+.fl.fh .fh-cta a{margin-left:auto;background:#0f2f4f;color:#fff;padding:.5rem 1.1rem;border-radius:999px;font-size:.95rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.fl.fh .fh-cta a:hover{background:#155799}
+.fh-talk{margin:1.1rem 0 0;padding:1rem 1.5rem;border-radius:14px;background:#fff;border:1px solid #e3e9ef;line-height:1.55}
+.fh-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.8rem;align-items:start}
+.fl.fh h2{color:#159957;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem}
+.fh-grp{background:#fff;border:1px solid #e3e9ef;border-radius:14px;padding:.4rem 1.25rem;margin:0 0 .9rem;box-shadow:0 2px 8px rgba(21,87,153,.06)}
+.fl.fh h3{color:#0f2f4f;font-size:1rem;font-weight:700;margin:.75rem 0 .1rem}
+.fh-row{display:flex;gap:.9rem;justify-content:space-between;align-items:baseline;padding:.6rem 0;border-top:1px solid #edf1f6;line-height:1.5}
+.fh-row:first-child,.fh-grp h3+.fh-row{border-top:0}
+.fh-row .d{flex:none;font-size:.78rem;font-weight:600;color:#155799;background:#e8f0f8;padding:.12rem .6rem;border-radius:999px;white-space:nowrap}
+.fh-foot{margin:2.2rem 0 0;font-size:.85rem;color:#6b7a8c;text-align:center}
+@media (max-width:820px){
+.fh-hero{padding:3.4rem 0 3.6rem}
+.fh-hg{grid-template-columns:1fr;gap:1.3rem}
+.fh-ph{width:150px;height:150px;order:-1}
+.fl.fh h1{font-size:2.1rem}.fl.fh h1 span{font-size:1.5rem}
+.fh-nav{margin-bottom:1.3rem}.fh-nav a.brand{flex-basis:100%}.fh-nav a:not(.brand){padding-left:0;padding-right:.9rem}
+.fl.fh .fh-cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(270px,82%);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 .8rem}
+.fh-cards .fl-card{scroll-snap-align:start}
+.fh-two{grid-template-columns:1fr}
+.fh-row{flex-direction:column-reverse;gap:.25rem;align-items:flex-start}
+.fl.fh .fh-cta a{margin-left:0}
+}
