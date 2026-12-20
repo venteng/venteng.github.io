@@ -11,7 +11,6 @@ title: FIMA Lab
 <div class="fl" data-lang="zh">
 <link rel="stylesheet" href="/lab/fima-lab.css">
 <div class="fl-hero">
-<canvas id="fl-mc" aria-hidden="true"></canvas>
 <div class="in">
 <img class="logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab 標誌">
 <div>
@@ -28,9 +27,8 @@ title: FIMA Lab
 <div class="fl-card">
 <svg class="viz" id="fl-v1" viewBox="0 0 300 140" role="img" aria-label="核貸門檻從「最準確」移到「最賺錢」。圓點大小 = 貸款金額；紅色 = 違約。"></svg>
 <p class="cap">動態：核貸門檻從「最準確」移到「最賺錢」。圓點大小 = 貸款金額；紅色 = 違約。</p>
-<p class="k">可解釋 AI 與金融科技</p>
-<h4>1. 打開 AI 黑盒子</h4>
-<p class="q">黑盒子留給魔術表演，別留給銀行。</p>
+<h4>I. 可解釋 AI 與金融科技</h4>
+<p class="q"><b>打開 AI 黑盒子。</b>黑盒子留給魔術表演，別留給銀行。</p>
 <p>銀行要模型會贏，監理機關要模型講得清楚，我們兩者兼顧。我們的透明信用評分卡，表現可與 XGBoost 匹敵，每個決策都看得懂，符合歐盟 AI 法案的要求。我們也讓模型直接追求放款人的獲利，而不只是準確度，並為每位借款人設定各自的成本。放款人賺到利潤，借款人得到理由。</p>
 <div class="now"><b>目前研究主題</b>💡 兼顧獲利與成本的透明信用評分卡<br>💡 圖神經網路<br>💡 信用評分與詐欺偵測</div>
 <p class="now">🎤 演講：〈Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring〉，<a href="https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng">Digital Finance for Supervision</a>，歐洲中央銀行，法蘭克福，2026 年 11 月 30 日 · <a href="https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf">投影片 (pdf)</a></p>
@@ -38,18 +36,16 @@ title: FIMA Lab
 <div class="fl-card">
 <svg class="viz" id="fl-v2" viewBox="0 0 300 140" role="img" aria-label="比特幣 30 分鐘波動度。新聞 📰 一出現，綠線讀進新聞修正預測；藍線只看市場資料。"></svg>
 <p class="cap">動態：比特幣 30 分鐘波動度。新聞 📰 一出現，綠線讀進新聞修正預測；藍線只看市場資料。</p>
-<p class="k">交易與投資組合管理</p>
-<h4>2. 聽懂市場</h4>
-<p class="q">我們預測資產報酬，但資產報酬不一定聽話。</p>
+<h4>II. 交易與投資組合管理</h4>
+<p class="q"><b>聽懂市場。</b>我們預測資產報酬，但資產報酬不一定聽話。</p>
 <p>市場透過價格、新聞與財務報表說話，我們三者都聽。我們的神經網路閱讀財經新聞，每 30 分鐘預測一次比特幣波動度；GPT-4o mini 把財務報表寫成文字報告，讓盈餘預測更準。剔除雜訊訊號後，一個比特幣交易策略的夏普比率從 1.12 提升到 1.50。最後，我們把預測化為投資組合：風險平價與加密貨幣指數追蹤。</p>
 <div class="now"><b>目前研究主題</b>💡 報酬、波動度與變異數預測<br>💡 交易與投資組合管理中的準確度與獲利</div>
 </div>
 <div class="fl-card">
-<svg class="viz" id="fl-v4" viewBox="0 0 300 140" role="img" aria-label="為深價外選擇權定價。一般蒙地卡羅很少碰到履約價；重要性抽樣把路徑導向那裡，再加權修正。同樣的計算量，誤差小很多。"></svg>
-<p class="cap">動態：為深價外選擇權定價。一般蒙地卡羅很少碰到履約價；重要性抽樣把路徑導向那裡，再加權修正。同樣的計算量，誤差小很多。</p>
-<p class="k">風險管理與衍生性金融商品</p>
-<h4>3. 馴服尾端風險</h4>
-<p class="q">我們替選擇權定價、避險，也研究尾端，讓您晚上睡得安穩。</p>
+<svg class="viz" id="fl-v5" viewBox="0 0 300 140" role="img" aria-label="波動隨機變化、帶有突發跳躍（橘點）的價格路徑。每跑完一條，連同 39 條看不見的路徑，把報酬放進右側直方圖；最差的 1%（橘色）決定 99% 風險值。"></svg>
+<p class="cap">動態：波動隨機變化、帶有突發跳躍（橘點）的價格路徑。每跑完一條，連同 39 條看不見的路徑，把報酬放進右側直方圖；最差的 1%（橘色）決定 99% 風險值。</p>
+<h4>III. 風險管理與衍生性金融商品</h4>
+<p class="q"><b>馴服尾端風險。</b>我們替選擇權定價、避險，也研究尾端，讓您晚上睡得安穩。</p>
 <p>市場崩跌時，重要的不是平均，而是尾端。我們依巴塞爾規範，以風險值（VaR）與預期損失（ES）衡量「百日一遇」的壞日子；對比特幣，我們的跳躍模型勝過 GARCH 類模型。同一套蒙地卡羅引擎也為選擇權定價與避險：重要性抽樣把模擬導向關鍵的罕見事件，不偏的 Greeks 即使報酬跳動也站得住。快得足以上交易台，嚴謹得足以過審稿人。</p>
 <div class="now"><b>目前研究主題</b>💡 風險值（VaR）與預期損失（ES）<br>💡 半導體供應鏈的韌性<br>💡 金融市場預警系統<br>💡 由現有選擇權為不存在的選擇權定價<br>💡 跨市場的定價核（pricing kernel）<br>💡 保險建模：死亡率與解約率建模</div>
 </div>

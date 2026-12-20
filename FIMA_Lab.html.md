@@ -11,7 +11,6 @@ title: FIMA Lab
 <div class="fl">
 <link rel="stylesheet" href="/lab/fima-lab.css">
 <div class="fl-hero">
-<canvas id="fl-mc" aria-hidden="true"></canvas>
 <div class="in">
 <img class="logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab logo">
 <div>
@@ -28,9 +27,8 @@ title: FIMA Lab
 <div class="fl-card">
 <svg class="viz" id="fl-v1" viewBox="0 0 300 140" role="img" aria-label="the approval cutoff moves from the most accurate point to the most profitable one. Dot size = loan size; red = default."></svg>
 <p class="cap">Live: the approval cutoff moves from the most accurate point to the most profitable one. Dot size = loan size; red = default.</p>
-<p class="k">Explainable AI &amp; FinTech</p>
-<h4>1. Open the Black Box</h4>
-<p class="q">Black boxes belong in magic shows, not in banks.</p>
+<h4>I. Explainable AI &amp; FinTech</h4>
+<p class="q"><b>Open the Black Box.</b> Black boxes belong in magic shows, not in banks.</p>
 <p>Banks want models that win; regulators want models that explain. We deliver both. Our transparent credit scorecards rival XGBoost while every decision stays readable, ready for the EU AI Act. We also train models to maximize the lender’s profit, not just accuracy, with a cost for each borrower. Lenders keep the profit; borrowers get a reason.</p>
 <div class="now"><b>Current research</b>💡 A transparent scorecard when profit and cost matter<br>💡 Graph neural networks<br>💡 Credit scoring and fraud detection</div>
 <p class="now">🎤 Talk: "Profit, Not Accuracy: Direct Utility Maximization with Borrower-Specific Costs in Credit Scoring", <a href="https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng">Digital Finance for Supervision</a>, European Central Bank, Frankfurt, 30 November 2026 · <a href="https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf">slides (pdf)</a></p>
@@ -38,18 +36,16 @@ title: FIMA Lab
 <div class="fl-card">
 <svg class="viz" id="fl-v2" viewBox="0 0 300 140" role="img" aria-label="30-minute Bitcoin volatility. When news 📰 breaks, the green forecast reads it; the blue one sees only market data."></svg>
 <p class="cap">Live: 30-minute Bitcoin volatility. When news 📰 breaks, the green forecast reads it; the blue one sees only market data.</p>
-<p class="k">Trading &amp; Portfolio Management</p>
-<h4>2. Listen to the Market</h4>
-<p class="q">We forecast asset returns. Asset returns do not always listen.</p>
+<h4>II. Trading &amp; Portfolio Management</h4>
+<p class="q"><b>Listen to the Market.</b> We forecast asset returns. Asset returns do not always listen.</p>
 <p>Markets speak in prices, news and financial statements. We listen to all three. Our neural networks read financial news to forecast Bitcoin volatility every 30 minutes; GPT-4o mini turns financial statements into written reports that sharpen earnings forecasts. Cutting noisy signals lifted a Bitcoin strategy’s Sharpe ratio from 1.12 to 1.50. Then we turn forecasts into portfolios: risk parity and crypto index tracking.</p>
 <div class="now"><b>Current research</b>💡 Return, volatility, and variance forecasts<br>💡 Accuracy versus profit in trading and portfolio management</div>
 </div>
 <div class="fl-card">
-<svg class="viz" id="fl-v4" viewBox="0 0 300 140" role="img" aria-label="pricing a far out-of-the-money option. Plain Monte Carlo rarely reaches the strike; importance sampling steers paths there, then reweights them. Same cost, a much smaller error."></svg>
-<p class="cap">Live: pricing a far out-of-the-money option. Plain Monte Carlo rarely reaches the strike; importance sampling steers paths there, then reweights them. Same cost, a much smaller error.</p>
-<p class="k">Risk Management &amp; Derivatives</p>
-<h4>3. Tame the Tails</h4>
-<p class="q">We price, hedge and study the tails, so you can sleep at night.</p>
+<svg class="viz" id="fl-v5" viewBox="0 0 300 140" role="img" aria-label="price paths with changing volatility and sudden jumps (orange dots). Each finished path, with 39 unseen ones, drops its return into the histogram; the worst 1% (orange) sets the 99% Value-at-Risk."></svg>
+<p class="cap">Live: price paths with changing volatility and sudden jumps (orange dots). Each finished path, with 39 unseen ones, drops its return into the histogram; the worst 1% (orange) sets the 99% Value-at-Risk.</p>
+<h4>III. Risk Management &amp; Derivatives</h4>
+<p class="q"><b>Tame the Tails.</b> We price, hedge and study the tails, so you can sleep at night.</p>
 <p>In a crash, the average does not matter; the tail does. We measure the one-in-a-hundred bad day with Value-at-Risk and Expected Shortfall, as Basel requires; for Bitcoin, our jump model beats GARCH-type benchmarks. The same Monte Carlo engine prices and hedges options: importance sampling steers paths to the rare events that matter, and unbiased Greeks hold even when payoffs jump. Fast enough for a desk, rigorous enough for a referee.</p>
 <div class="now"><b>Current research</b>💡 VaR and expected shortfall<br>💡 Resilience of the semiconductor supply chain<br>💡 An early warning system for the financial markets<br>💡 Pricing non-existent options from existing options<br>💡 Pricing kernels among markets<br>💡 Modeling in insurance: Mortality and lapse modeling</div>
 </div>
