@@ -59,8 +59,8 @@ title: FIMA Lab
 </ul>
 <h3 class="sec" id="join">Interested in joining? Let’s make an impact together!</h3>
 <ul class="fl-join">
-<li><span class="ic">📘</span><span>Take my <i>Machine Learning &amp; FinTech</i> course. It builds the skills our research uses; highly recommended.</span></li>
 <li><span class="ic">🗓️</span><span>You <b>MUST</b> attend the weekly lab meeting, Wednesday afternoon. Bring questions; snacks are likely.</span></li>
+<li><span class="ic">📘</span><span>Take my <i>Machine Learning &amp; FinTech</i> course. It builds the skills our research uses; highly recommended.</span></li>
 <li><span class="ic">🧭</span><span>From another department? Review the suggested <a href="https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&amp;id=5997&amp;serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c">course plan</a> for a solid base in finance.</span></li>
 <li><span class="ic">✉️</span><span>Email me your transcript, statement of purpose, and CV: <a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
 </ul>
