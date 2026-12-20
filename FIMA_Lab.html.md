@@ -19,7 +19,7 @@ title: FIMA Lab
 </div>
 </div>
 <p class="intro">Welcome to FIMA Lab. Founded by Prof. Huei-Wen Teng in 2010 and now based at National Yang Ming Chiao Tung University, Taiwan, we bring together statistics, machine learning, financial engineering, and FinTech to turn data into practical, evidence-based answers. We publish with collaborators around the world, mentor students, and work with industry on real problems. Researchers, students, and companies are all welcome.</p>
-<div class="fl-btns"><a href="#research">🔬 Our research</a><a href="#join">🚀 Join us</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
+<div class="fl-btns"><a href="#research">🔬 Our research</a><a href="#industry">🤝 Industry collaboration</a><a href="#join">🚀 Join us</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div>
 <h3 class="sec" id="research">Our research, in three pillars</h3>
 <p class="lead">Lab members collaborate across them. Each picture replays one of our results, live, on simulated data.</p>
@@ -52,10 +52,9 @@ title: FIMA Lab
 </div>
 <h3 class="sec" id="industry">Industry partners? Bring us a problem.</h3>
 <ul class="fl-join">
-<li><span class="ic">💳</span><span><b>Credit scoring:</b> transparent scorecards that also count the profit.</span></li>
-<li><span class="ic">📊</span><span><b>Portfolio management:</b> forecasts from prices, news and statements, turned into portfolios.</span></li>
-<li><span class="ic">📉</span><span><b>Market risk:</b> tail risk, Value-at-Risk and Expected Shortfall under the Basel rules, for any asset class.</span></li>
-<li><span class="ic">🛡️</span><span><b>Derivatives hedging:</b> fast, accurate Monte Carlo pricing and hedging.</span></li>
+<li><span class="ic">💳</span><span><b>I. Explainable AI &amp; FinTech:</b> credit scoring and AI models that regulators can read and that count the profit.</span></li>
+<li><span class="ic">📊</span><span><b>II. Trading &amp; Portfolio Management:</b> forecasts from prices, news and financial statements, turned into strategies and portfolios.</span></li>
+<li><span class="ic">🛡️</span><span><b>III. Risk Management &amp; Derivatives:</b> Value-at-Risk and Expected Shortfall under the Basel rules, and fast Monte Carlo pricing and hedging, for any asset class.</span></li>
 <li><span class="ic">✉️</span><span>Write to us: <a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
 </ul>
 <h3 class="sec" id="join">Interested in joining? Let’s make an impact together!</h3>

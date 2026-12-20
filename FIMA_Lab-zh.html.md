@@ -19,7 +19,7 @@ title: FIMA Lab
 </div>
 </div>
 <p class="intro">歡迎來到 FIMA Lab！本實驗室由鄧惠文教授於 2010 年創立，現設於國立陽明交通大學。我們結合統計、機器學習、財務工程與金融科技，將資料轉化為實用、有實證依據的答案。我們與世界各地的學者合作發表研究、培育學生，並與業界攜手解決實際問題。誠摯歡迎研究人員、同學與企業與我們聯繫。</p>
-<div class="fl-btns"><a href="#research">🔬 研究領域</a><a href="#join">🚀 加入我們</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
+<div class="fl-btns"><a href="#research">🔬 研究領域</a><a href="#industry">🤝 產學合作</a><a href="#join">🚀 加入我們</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div>
 <h3 class="sec" id="research">我們的研究：三大領域</h3>
 <p class="lead">成員跨領域合作。每張圖都以模擬資料，即時重現我們的一項研究成果。</p>
@@ -52,10 +52,9 @@ title: FIMA Lab
 </div>
 <h3 class="sec" id="industry">業界夥伴？帶著您的問題來找我們！</h3>
 <ul class="fl-join">
-<li><span class="ic">💳</span><span><b>信用評分：</b>透明、同時算進獲利的評分卡。</span></li>
-<li><span class="ic">📊</span><span><b>投資組合管理：</b>從價格、新聞與財務報表預測，再化為投資組合。</span></li>
-<li><span class="ic">📉</span><span><b>市場風險：</b>巴塞爾規範下的尾端風險、風險值與預期損失，適用於各類資產。</span></li>
-<li><span class="ic">🛡️</span><span><b>衍生性金融商品避險：</b>快速、準確的蒙地卡羅定價與避險。</span></li>
+<li><span class="ic">💳</span><span><b>I. 可解釋 AI 與金融科技：</b>監理機關看得懂、同時算進獲利的信用評分與 AI 模型。</span></li>
+<li><span class="ic">📊</span><span><b>II. 交易與投資組合管理：</b>從價格、新聞與財務報表預測，再化為交易策略與投資組合。</span></li>
+<li><span class="ic">🛡️</span><span><b>III. 風險管理與衍生性金融商品：</b>巴塞爾規範下的風險值與預期損失，以及快速的蒙地卡羅定價與避險，適用於各類資產。</span></li>
 <li><span class="ic">✉️</span><span>歡迎來信洽談：<a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
 </ul>
 <h3 class="sec" id="join">想加入我們？一起創造影響力！</h3>
