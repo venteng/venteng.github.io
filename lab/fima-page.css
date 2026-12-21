@@ -2,9 +2,8 @@
    Loaded after fima-lab.css and fima-home.css (hero, nav, colors come from those two).
    The hero is raw HTML. The body stays ordinary markdown inside <div class="fl fh fh-body fp" markdown="1">,
    so a list item or a table row is added the usual way: this file only gives them the look. */
-.fl.fh .fp-hero{padding:3.6rem 0 2.3rem}
+.fl.fh .fp-hero{padding:1.4rem 0 2.3rem}
 .fp-hero .fh-nav{margin-bottom:1.6rem}
-.fh-nav a.here{background:rgba(255,255,255,.2)}
 .fl.fh .fp-hero h1{font-size:2.5rem}
 .fp-hero .fh-tag{margin:.5rem 0 0}
 .fp-hero .fh-bio{margin:1rem 0 0}
@@ -54,3 +53,11 @@
 .fl.fp ol>li{padding-left:2.4rem}
 .fl.fp tbody{grid-template-columns:1fr}
 }
+/* FIMA Lab page (FIMA_Lab.html, FIMA_Lab-zh.html), 2026-12-21: the same hero, with the logo at the right.
+   Its body is the page's own raw HTML inside <div class="fh-body">, without .fp. */
+@media (min-width:821px){.fp-hero .fh-hg{grid-template-columns:minmax(0,1fr) 180px}}
+.fp-logo{width:180px;height:180px;border-radius:24px;background:#fff;padding:10px;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:fl-pop .9s cubic-bezier(.2,1.4,.4,1) both}
+.fp-hero .fp-quip{font-style:italic;opacity:.85;margin:.25rem 0 0}
+.fl.fh h3.sec{color:#159957;font-size:1.45rem;font-weight:400;margin:2.4rem 0 .5rem;scroll-margin-top:4rem}
+.fl.fh .fl-join{background:#fff;border:1px solid #e3e9ef;box-shadow:0 2px 8px rgba(21,87,153,.06)}
+@media (max-width:820px){.fp-logo{display:none}}

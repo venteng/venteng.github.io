@@ -3,24 +3,21 @@ layout: default
 title: FIMA Lab
 ---
 
-<!-- topbar:begin — written by src/ref_site_topbar.py; do not edit by hand -->
-<div style="position:fixed;top:10px;left:10px;z-index:1000;display:flex;gap:8px;font-size:14px;"><a href="https://venteng.github.io/FIMA_Lab.html" style="background:#fff;color:#155799;padding:6px 12px;border-radius:6px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.35);">English</a><a href="https://venteng.github.io/index-zh.html" style="background:#fff;color:#155799;padding:6px 12px;border-radius:6px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.35);">🏠 首頁</a></div>
-<style>.page-header{padding-top:3.75rem !important;}</style>
-<!-- topbar:end -->
-
-<div class="fl" data-lang="zh">
+<div class="fl fh" data-lang="zh">
 <link rel="stylesheet" href="/lab/fima-lab.css">
-<div class="fl-hero">
-<div class="in">
-<img class="logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab 標誌">
-<div>
-<h2>讓資料說實話。</h2>
-<p class="quip">午餐前先模擬一萬種未來，再挑出最誠實的那一個。</p>
-</div>
-</div>
-<p class="intro">歡迎來到 FIMA Lab！本實驗室由鄧惠文教授於 2010 年創立，現設於國立陽明交通大學。我們結合統計、機器學習、財務工程與金融科技，將資料轉化為實用、有實證依據的答案。我們與世界各地的學者合作發表研究、培育學生，並與業界攜手解決實際問題。誠摯歡迎研究人員、同學與企業與我們聯繫。</p>
+<link rel="stylesheet" href="/lab/fima-home.css">
+<link rel="stylesheet" href="/lab/fima-page.css">
+<div class="fh-hero fp-hero"><div class="fh-in">
+<div class="fh-nav"><a href="https://venteng.github.io/index-zh.html">🏠 首頁</a><a class="here" href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students-zh.html">🧑‍🎓 實驗室成員</a><a href="https://venteng.github.io/Publication.html">📚 論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">📖 教學</a><a class="lang" href="https://venteng.github.io/FIMA_Lab.html">🌐 English</a></div>
+<div class="fh-hg"><div>
+<h1>FIMA Lab</h1>
+<p class="fh-tag">讓資料說實話。</p>
+<p class="fp-quip">午餐前先模擬一萬種未來，再挑出最誠實的那一個。</p>
+<p class="fh-bio">歡迎來到 FIMA Lab！本實驗室由鄧惠文教授於 2010 年創立，現設於國立陽明交通大學。我們結合統計、機器學習、財務工程與金融科技，將資料轉化為實用、有實證依據的答案。我們與世界各地的學者合作發表研究、培育學生，並與業界攜手解決實際問題。誠摯歡迎研究人員、同學與企業與我們聯繫。</p>
 <div class="fl-btns"><a href="#research">🔬 研究領域</a><a href="#industry">🤝 產學合作</a><a href="#join">🚀 加入我們</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
-</div>
+</div><img class="fp-logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab 標誌"></div>
+</div></div>
+<div class="fh-body">
 <h3 class="sec" id="research">我們的研究：三大領域</h3>
 <p class="lead">成員跨領域合作。每張圖都以模擬資料，即時重現我們的一項研究成果。</p>
 <div class="fl-grid">
@@ -65,10 +62,8 @@ title: FIMA Lab
 <li><span class="ic">✉️</span><span>歡迎來信，並附上成績單、讀書計畫與履歷：<a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
 </ul>
 <p style="margin-top:1.2rem">📚 研究成果：<a href="https://venteng.github.io/Publication.html">論文列表</a></p>
+<p class="fh-foot">🏠 <a href="https://venteng.github.io/index-zh.html">回首頁</a></p>
+</div>
 </div>
 
 <script src="/lab/fima-lab.js"></script>
-
----
-
-🏠 [回首頁](https://venteng.github.io/index-zh.html)

@@ -4,16 +4,11 @@ author: "Huei-Wen Teng"
 description: "國立陽明交通大學 教授"
 ---
 
-<!-- topbar:begin — written by src/ref_site_topbar.py; do not edit by hand -->
-<div style="position:fixed;top:10px;left:10px;z-index:1000;display:flex;gap:8px;font-size:14px;"><a href="https://venteng.github.io" style="background:#fff;color:#155799;padding:6px 12px;border-radius:6px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.35);">English</a></div>
-<style>.page-header{padding-top:3.75rem !important;}</style>
-<!-- topbar:end -->
-
 <div class="fl fh" data-lang="zh">
 <link rel="stylesheet" href="/lab/fima-lab.css">
 <link rel="stylesheet" href="/lab/fima-home.css">
 <div class="fh-hero"><div class="fh-in">
-<div class="fh-nav"><a class="brand" href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/FIMA_Lab-zh.html">🌟 FIMA Lab</a><a href="https://venteng.github.io/Publication.html">📚 論文列表</a><a href="https://venteng.github.io/Students-zh.html">🧑‍🎓 實驗室成員</a><a href="https://venteng.github.io/Teaching-zh.html">📖 教學</a></div>
+<div class="fh-nav"><a class="here" href="https://venteng.github.io/index-zh.html">🏠 首頁</a><a href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students-zh.html">🧑‍🎓 實驗室成員</a><a href="https://venteng.github.io/Publication.html">📚 論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">📖 教學</a><a class="lang" href="https://venteng.github.io">🌐 English</a></div>
 <div class="fh-hg"><div>
 <h1>鄧惠文 <span>Huei-Wen Teng</span></h1>
 <p class="fh-tag">讓資料說實話。</p>

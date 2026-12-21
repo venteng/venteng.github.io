@@ -3,24 +3,21 @@ layout: default
 title: FIMA Lab
 --- 
 
-<!-- topbar:begin — written by src/ref_site_topbar.py; do not edit by hand -->
-<div style="position:fixed;top:10px;left:10px;z-index:1000;display:flex;gap:8px;font-size:14px;"><a href="https://venteng.github.io/FIMA_Lab-zh.html" style="background:#fff;color:#155799;padding:6px 12px;border-radius:6px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.35);">中文</a><a href="https://venteng.github.io" style="background:#fff;color:#155799;padding:6px 12px;border-radius:6px;font-weight:600;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.35);">🏠 Home</a></div>
-<style>.page-header{padding-top:3.75rem !important;}</style>
-<!-- topbar:end -->
-
-<div class="fl">
+<div class="fl fh">
 <link rel="stylesheet" href="/lab/fima-lab.css">
-<div class="fl-hero">
-<div class="in">
-<img class="logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab logo">
-<div>
-<h2>Data in. Honest answers out.</h2>
-<p class="quip">We simulate ten thousand futures before lunch, then pick the honest one.</p>
-</div>
-</div>
-<p class="intro">Welcome to FIMA Lab. Founded by Prof. Huei-Wen Teng in 2010 and now based at National Yang Ming Chiao Tung University, Taiwan, we bring together statistics, machine learning, financial engineering, and FinTech to turn data into practical, evidence-based answers. We publish with collaborators around the world, mentor students, and work with industry on real problems. Researchers, students, and companies are all welcome.</p>
+<link rel="stylesheet" href="/lab/fima-home.css">
+<link rel="stylesheet" href="/lab/fima-page.css">
+<div class="fh-hero fp-hero"><div class="fh-in">
+<div class="fh-nav"><a href="https://venteng.github.io">🏠 Home</a><a class="here" href="https://venteng.github.io/FIMA_Lab.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students.html">🧑‍🎓 Lab Members</a><a href="https://venteng.github.io/Publication.html">📚 Publications</a><a href="https://venteng.github.io/Teaching.html">📖 Teaching</a><a class="lang" href="https://venteng.github.io/FIMA_Lab-zh.html">🌐 中文</a></div>
+<div class="fh-hg"><div>
+<h1>FIMA Lab</h1>
+<p class="fh-tag">Data in. Honest answers out.</p>
+<p class="fp-quip">We simulate ten thousand futures before lunch, then pick the honest one.</p>
+<p class="fh-bio">Welcome to FIMA Lab. Founded by Prof. Huei-Wen Teng in 2010 and now based at National Yang Ming Chiao Tung University, Taiwan, we bring together statistics, machine learning, financial engineering, and FinTech to turn data into practical, evidence-based answers. We publish with collaborators around the world, mentor students, and work with industry on real problems. Researchers, students, and companies are all welcome.</p>
 <div class="fl-btns"><a href="#research">🔬 Our research</a><a href="#industry">🤝 Industry collaboration</a><a href="#join">🚀 Join us</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
-</div>
+</div><img class="fp-logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab logo"></div>
+</div></div>
+<div class="fh-body">
 <h3 class="sec" id="research">Our research, in three pillars</h3>
 <p class="lead">Lab members collaborate across them. Each picture replays one of our results, live, on simulated data.</p>
 <div class="fl-grid">
@@ -65,10 +62,8 @@ title: FIMA Lab
 <li><span class="ic">✉️</span><span>Email me your transcript, statement of purpose, and CV: <a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
 </ul>
 <p style="margin-top:1.2rem">📚 Our publications: <a href="https://venteng.github.io/Publication.html">Publications</a></p>
+<p class="fh-foot">🏠 <a href="https://venteng.github.io">Back Home</a></p>
+</div>
 </div>
 
 <script src="/lab/fima-lab.js"></script>
-
----
-
-🏠 [Back Home](https://venteng.github.io)
