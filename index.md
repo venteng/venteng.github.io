@@ -13,7 +13,6 @@ description: "Professor at National Yang Ming Chiao Tung University"
 <h1>Huei-Wen Teng <span>鄧惠文</span></h1>
 <p class="fh-tag">Data in. Honest answers out.</p>
 <p class="fh-bio">I am a Professor in the Department of Information Management and Finance at National Yang Ming Chiao Tung University (NYCU). I lead the <a href="https://venteng.github.io/FIMA_Lab.html">FIMA Lab</a> (Finance · Intelligence · Math · Analytics), an academic research lab in FinTech and statistical modeling.</p>
-<div class="fh-cta" id="industry"><span><b>Bring me a problem</b> in credit scoring, portfolio management, market risk, or derivatives hedging</span><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div><img class="fh-ph" src="/assets/HWTeng.jpg" alt="Huei-Wen Teng"></div>
 </div></div>
 <div class="fh-body">

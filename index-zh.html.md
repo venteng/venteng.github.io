@@ -13,7 +13,6 @@ description: "國立陽明交通大學 教授"
 <h1>鄧惠文 <span>Huei-Wen Teng</span></h1>
 <p class="fh-tag">讓資料說實話。</p>
 <p class="fh-bio">我是國立陽明交通大學資訊管理與財務金融學系教授，主持 <a href="https://venteng.github.io/FIMA_Lab-zh.html">FIMA Lab</a>（Finance · Intelligence · Math · Analytics），一個以金融科技與統計建模為主的學術研究實驗室。</p>
-<div class="fh-cta" id="industry"><span><b>帶著您的問題來找我</b>：信用評分、投資組合管理、市場風險、衍生性金融商品避險</span><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div><img class="fh-ph" src="/assets/HWTeng.jpg" alt="鄧惠文"></div>
 </div></div>
 <div class="fh-body">
