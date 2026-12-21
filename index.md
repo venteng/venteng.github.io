@@ -13,7 +13,7 @@ description: "Professor at National Yang Ming Chiao Tung University"
 <h1>Huei-Wen Teng <span>鄧惠文</span></h1>
 <p class="fh-tag">Data in. Honest answers out.</p>
 <p class="fh-bio">I am a Professor in the Department of Information Management and Finance at National Yang Ming Chiao Tung University (NYCU). I lead the <a href="https://venteng.github.io/FIMA_Lab.html">FIMA Lab</a> (Finance · Intelligence · Math · Analytics), an academic research lab in FinTech and statistical modeling.</p>
-<div class="fl-btns"><a href="https://venteng.github.io/FIMA_Lab.html#research">🔬 Research</a><a href="#industry">🤝 Industry collaboration</a><a href="https://venteng.github.io/Publication.html">📚 Publications</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
+<div class="fh-cta" id="industry"><span><b>Bring me a problem</b> in credit scoring, portfolio management, market risk, or derivatives hedging</span><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div><img class="fh-ph" src="/assets/HWTeng.jpg" alt="Huei-Wen Teng"></div>
 </div></div>
 <div class="fh-body">
@@ -34,7 +34,6 @@ description: "Professor at National Yang Ming Chiao Tung University"
 <p class="q"><b>Tame the Tails.</b> We price, hedge and study the tails, so you can sleep at night.</p>
 </a>
 </div>
-<div class="fh-cta" id="industry"><span><b>Bring me a problem</b> in credit scoring, portfolio management, market risk, or derivatives hedging</span><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 <div class="fh-talk">🎤 <b>Latest talk:</b> profit-driven credit scoring, <a href="https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng">Digital Finance for Supervision</a>, European Central Bank, Frankfurt, 30 November 2026 · <a href="https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf">slides (pdf)</a></div>
 <div class="fh-two">
 <div>
@@ -73,7 +72,7 @@ description: "Professor at National Yang Ming Chiao Tung University"
 </div>
 </div>
 </div>
-<p class="fh-foot">Papers link to their journals, talks to their slides. Last updated 2026-12-20.</p>
+<p class="fh-foot">Papers link to their journals, talks to their slides. Last updated 2026-12-21.</p>
 </div>
 </div>
 

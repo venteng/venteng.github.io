@@ -13,7 +13,7 @@ description: "國立陽明交通大學 教授"
 <h1>鄧惠文 <span>Huei-Wen Teng</span></h1>
 <p class="fh-tag">讓資料說實話。</p>
 <p class="fh-bio">我是國立陽明交通大學資訊管理與財務金融學系教授，主持 <a href="https://venteng.github.io/FIMA_Lab-zh.html">FIMA Lab</a>（Finance · Intelligence · Math · Analytics），一個以金融科技與統計建模為主的學術研究實驗室。</p>
-<div class="fl-btns"><a href="https://venteng.github.io/FIMA_Lab-zh.html#research">🔬 研究領域</a><a href="#industry">🤝 產學合作</a><a href="https://venteng.github.io/Publication.html">📚 論文列表</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
+<div class="fh-cta" id="industry"><span><b>帶著您的問題來找我</b>：信用評分、投資組合管理、市場風險、衍生性金融商品避險</span><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 </div><img class="fh-ph" src="/assets/HWTeng.jpg" alt="鄧惠文"></div>
 </div></div>
 <div class="fh-body">
@@ -34,7 +34,6 @@ description: "國立陽明交通大學 教授"
 <p class="q"><b>馴服尾端風險。</b>我們替選擇權定價、避險，也研究尾端，讓您晚上睡得安穩。</p>
 </a>
 </div>
-<div class="fh-cta" id="industry"><span><b>帶著您的問題來找我</b>：信用評分、投資組合管理、市場風險、衍生性金融商品避險</span><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
 <div class="fh-talk">🎤 <b>最新演講：</b>以獲利為目標的信用評分，<a href="https://digital-ai-finance.github.io/digital-finance-supervision/#abs-teng">Digital Finance for Supervision</a>，歐洲中央銀行，法蘭克福，2026 年 11 月 30 日 · <a href="https://venteng.github.io/slides/20261130-TEN-CHE-profit-credit-scoring.pdf">投影片 (pdf)</a></div>
 <div class="fh-two">
 <div>
@@ -73,7 +72,7 @@ description: "國立陽明交通大學 教授"
 </div>
 </div>
 </div>
-<p class="fh-foot">論文連結至期刊，演講連結至投影片。最後更新：2026-12-20</p>
+<p class="fh-foot">論文連結至期刊，演講連結至投影片。最後更新：2026-12-21</p>
 </div>
 </div>
 

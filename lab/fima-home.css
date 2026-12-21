@@ -27,10 +27,12 @@ body{overflow-x:clip;background:#f4f7fb}
 .fl.fh a.fl-card{display:block;color:inherit;text-decoration:none}
 .fh-cards .fl-card h4{margin-top:.75rem}
 .fh-cards .fl-card .q{margin-bottom:0}
-.fh-cta{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:center;margin:2rem 0 0;padding:1.2rem 1.5rem;border-radius:14px;background:linear-gradient(90deg,#e3f2ea,#dfeaf6);font-size:1.15rem;line-height:1.5}
-.fh-cta b{color:#0f2f4f}
-.fl.fh .fh-cta a{margin-left:auto;background:#0f2f4f;color:#fff;padding:.5rem 1.1rem;border-radius:999px;font-size:.95rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.fl.fh .fh-cta a:hover{background:#155799}
+/* "Bring me a problem": inside the hero since 2026-12-21 (her word), where the four buttons were */
+.fl.fh .fh-cta{display:flex;flex-wrap:wrap;gap:.7rem 1.1rem;align-items:center;max-width:43rem;margin:0;padding:.85rem 1.1rem .85rem 1.25rem;border-radius:14px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.45);font-size:1.08rem;line-height:1.5}
+.fh-cta span{flex:1 1 17rem}
+.fl.fh .fh-cta a{flex:none;background:#fff;color:#0f2f4f;padding:.5rem 1.1rem;border-radius:999px;font-size:.95rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.fl.fh .fh-cta a:hover{background:#e3f2ea}
+.fl.fh .fh-cards+.fh-talk{margin-top:2rem}
 .fh-talk{margin:1.1rem 0 0;padding:1rem 1.5rem;border-radius:14px;background:#fff;border:1px solid #e3e9ef;line-height:1.55}
 .fh-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.8rem;align-items:start}
 .fl.fh h2{color:#159957;font-size:1.45rem;font-weight:400;margin:2.2rem 0 .8rem}
@@ -50,5 +52,4 @@ body{overflow-x:clip;background:#f4f7fb}
 .fh-cards .fl-card{scroll-snap-align:start}
 .fh-two{grid-template-columns:1fr}
 .fh-row{flex-direction:column-reverse;gap:.25rem;align-items:flex-start}
-.fl.fh .fh-cta a{margin-left:0}
 }
