@@ -22,7 +22,7 @@ title: 實驗室成員
 ### 博士生
 
 1. **李彥璋** — 資訊管理與財務金融學系，2023 年 2 月起，與[俞明德教授](https://qf.site.nthu.edu.tw/p/405-1366-220485,c5738.php?Lang=zh-tw)（國立清華大學）共同指導<br>
-   ⭐ [鄧惠文等（2026），*International Review of Economics and Finance*](https://venteng.github.io/papers/chen2025why-AAM.pdf)，已接受
+   ⭐ [鄧惠文等（2027），*International Review of Economics and Finance*](https://doi.org/10.1016/j.iref.2026.106226)
 2. **張哲睿** — 資訊管理與財務金融學系，2026 年 2 月起
 
 ### 碩士生
@@ -86,7 +86,7 @@ title: 實驗室成員
     ⭐ [林春成等（2026），*Computational Economics*](https://venteng.github.io/papers/lin2025cardinality-AAM.pdf)，已接受
 12. **陳彥廷** — 資訊管理與財務金融學系 碩士，2024 年 7 月<br>
     《探索比特幣報酬的多方面驅動因素分析》<br>
-    ⭐ [鄧惠文等（2026），*International Review of Economics and Finance*](https://venteng.github.io/papers/chen2025why-AAM.pdf)，已接受
+    ⭐ [鄧惠文等（2027），*International Review of Economics and Finance*](https://doi.org/10.1016/j.iref.2026.106226)
 13. **[鄭翔澧](https://www.linkedin.com/in/siang-li-jheng-bb3103334/)** — 資訊管理與財務金融學系 碩士，2024 年 7 月<br>
     《臺灣高市值產業的金融風險指標》
 14. **吳旻修** — 資訊管理與財務金融學系 碩士，2024 年 7 月<br>

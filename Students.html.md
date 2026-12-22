@@ -22,7 +22,7 @@ title: Lab Members
 ### Ph.D. Students
 
 1. **Yen-Chang Lee** — Information Management and Finance, since Feb 2023, co-advised with [Prof. Min-Teh Yu](https://qf.site.nthu.edu.tw/p/405-1366-220485,c5738.php?Lang=zh-tw) (National Tsing Hua University)<br>
-   ⭐ [Teng et al. (2026), *International Review of Economics and Finance*](https://venteng.github.io/papers/chen2025why-AAM.pdf), Accepted
+   ⭐ [Teng et al. (2027), *International Review of Economics and Finance*](https://doi.org/10.1016/j.iref.2026.106226)
 2. **Che-Jui Chang (Jerry)** — Information Management and Finance, since Feb 2026
 
 ### Master's Students
@@ -86,7 +86,7 @@ title: Lab Members
     ⭐ [Lin et al. (2026), *Computational Economics*](https://venteng.github.io/papers/lin2025cardinality-AAM.pdf), Accepted
 12. **Yen-Ting Chen** — M.S., Information Management and Finance, Jul 2024<br>
     *Exploring Multifaceted Drivers for Bitcoin Return Analysis*<br>
-    ⭐ [Teng et al. (2026), *International Review of Economics and Finance*](https://venteng.github.io/papers/chen2025why-AAM.pdf), Accepted
+    ⭐ [Teng et al. (2027), *International Review of Economics and Finance*](https://doi.org/10.1016/j.iref.2026.106226)
 13. **[Siang-Li Jheng](https://www.linkedin.com/in/siang-li-jheng-bb3103334/)** — M.S., Information Management and Finance, Jul 2024<br>
     *Financial Risk Meters in Taiwan's High-Cap Sectors*
 14. **Min-Hsiu Wu** — M.S., Information Management and Finance, Jul 2024<br>
