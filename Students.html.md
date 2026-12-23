@@ -83,7 +83,7 @@ title: Lab Members
    *Redesigning Solar Contracts to Unlock Long-Term ESG Investment*
 11. **Wei-Cheng Lin** — M.S., Industrial Engineering and Management, Dec 2024, co-advised with [Prof. Chun-Cheng Lin](https://cclin321.iem.nycu.edu.tw/林春成)<br>
     *Particle Swarm Optimization for Cardinality-Constrained Portfolio Optimization in Cryptocurrency Index Tracking*<br>
-    ⭐ [Lin et al. (2026), *Computational Economics*](https://venteng.github.io/papers/lin2025cardinality-AAM.pdf), Accepted
+    ⭐ [Lin et al. (2026), *Computational Economics*](https://doi.org/10.1007/s10614-026-11515-4)
 12. **Yen-Ting Chen** — M.S., Information Management and Finance, Jul 2024<br>
     *Exploring Multifaceted Drivers for Bitcoin Return Analysis*<br>
     ⭐ [Teng et al. (2027), *International Review of Economics and Finance*](https://doi.org/10.1016/j.iref.2026.106226)
