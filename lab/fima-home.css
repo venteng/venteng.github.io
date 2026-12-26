@@ -5,7 +5,7 @@
 body{overflow-x:clip;background:#f4f7fb}
 .main-content{background:#f4f7fb}
 .fl.fh{color:#25364a;font-size:1rem;line-height:1.6}
-.fh-hero{width:100vw;margin:-2rem 0 0 calc(50% - 50vw);background:linear-gradient(120deg,#0f2f4f,#155799 55%,#159957);color:#fff;padding:1.4rem 0 4.6rem}
+.fh-hero{width:100vw;margin:-2rem 0 0 calc(50% - 50vw);background:#092141;color:#fff;padding:1.4rem 0 4.6rem}
 .fh-in{width:min(1040px,calc(100vw - 2.4rem));margin:0 auto}
 /* the menu: one line per page, written by 01-profile/src/ref_site_topbar.py (her rule, 2026-12-21) */
 .fh-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.2rem .3rem;align-items:center;font-size:.92rem;font-weight:600;margin:0 0 2rem}

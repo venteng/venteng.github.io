@@ -9,7 +9,7 @@ title: Publications
 <link rel="stylesheet" href="/lab/fima-home.css">
 <link rel="stylesheet" href="/lab/fima-page.css">
 <div class="fh-hero fp-hero"><div class="fh-in">
-<div class="fh-nav"><a href="https://venteng.github.io">🏠 Home</a><a href="https://venteng.github.io/FIMA_Lab.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students.html">🧑‍🎓 Lab Members</a><a class="here" href="https://venteng.github.io/Publication.html">📚 Publications</a><a href="https://venteng.github.io/Teaching.html">📖 Teaching</a><a class="lang" href="https://venteng.github.io/index-zh.html">🌐 中文</a></div>
+<div class="fh-nav"><a href="https://venteng.github.io">Home</a><a href="https://venteng.github.io/FIMA_Lab.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students.html">Lab Members</a><a class="here" href="https://venteng.github.io/Publication.html">Publications</a><a href="https://venteng.github.io/Teaching.html">Teaching</a><a class="lang" href="https://venteng.github.io/index-zh.html">中文</a></div>
 <h1>Publications</h1>
 <p class="fh-tag">Come for the abstracts. Stay for the appendices.</p>
 <div class="fl-btns"><a href="#journal-articles">Journal articles<b>29</b></a><a href="#comments">Comments<b>1</b></a><a href="#conference-proceedings">Conference proceedings<b>2</b></a><a href="#book-chapters">Book chapters<b>4</b></a><a href="#submitted-papers">Submitted papers<b>6</b></a></div>

@@ -8,7 +8,7 @@ title: FIMA Lab
 <link rel="stylesheet" href="/lab/fima-home.css">
 <link rel="stylesheet" href="/lab/fima-page.css">
 <div class="fh-hero fp-hero"><div class="fh-in">
-<div class="fh-nav"><a href="https://venteng.github.io/index-zh.html">🏠 首頁</a><a class="here" href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students-zh.html">🧑‍🎓 實驗室成員</a><a href="https://venteng.github.io/Publication.html">📚 論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">📖 教學</a><a class="lang" href="https://venteng.github.io/FIMA_Lab.html">🌐 English</a></div>
+<div class="fh-nav"><a href="https://venteng.github.io/index-zh.html">首頁</a><a class="here" href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students-zh.html">實驗室成員</a><a href="https://venteng.github.io/Publication.html">論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">教學</a><a class="lang" href="https://venteng.github.io/FIMA_Lab.html">English</a></div>
 <div class="fh-hg"><div>
 <h1>FIMA Lab</h1>
 <p class="fh-tag">讓資料說實話。</p>

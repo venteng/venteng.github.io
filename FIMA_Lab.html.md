@@ -8,7 +8,7 @@ title: FIMA Lab
 <link rel="stylesheet" href="/lab/fima-home.css">
 <link rel="stylesheet" href="/lab/fima-page.css">
 <div class="fh-hero fp-hero"><div class="fh-in">
-<div class="fh-nav"><a href="https://venteng.github.io">🏠 Home</a><a class="here" href="https://venteng.github.io/FIMA_Lab.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students.html">🧑‍🎓 Lab Members</a><a href="https://venteng.github.io/Publication.html">📚 Publications</a><a href="https://venteng.github.io/Teaching.html">📖 Teaching</a><a class="lang" href="https://venteng.github.io/FIMA_Lab-zh.html">🌐 中文</a></div>
+<div class="fh-nav"><a href="https://venteng.github.io">Home</a><a class="here" href="https://venteng.github.io/FIMA_Lab.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students.html">Lab Members</a><a href="https://venteng.github.io/Publication.html">Publications</a><a href="https://venteng.github.io/Teaching.html">Teaching</a><a class="lang" href="https://venteng.github.io/FIMA_Lab-zh.html">中文</a></div>
 <div class="fh-hg"><div>
 <h1>FIMA Lab</h1>
 <p class="fh-tag">Data in. Honest answers out.</p>

@@ -8,7 +8,7 @@ title: 實驗室成員
 <link rel="stylesheet" href="/lab/fima-home.css">
 <link rel="stylesheet" href="/lab/fima-page.css">
 <div class="fh-hero fp-hero"><div class="fh-in">
-<div class="fh-nav"><a href="https://venteng.github.io/index-zh.html">🏠 首頁</a><a href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a class="here" href="https://venteng.github.io/Students-zh.html">🧑‍🎓 實驗室成員</a><a href="https://venteng.github.io/Publication.html">📚 論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">📖 教學</a><a class="lang" href="https://venteng.github.io/Students.html">🌐 English</a></div>
+<div class="fh-nav"><a href="https://venteng.github.io/index-zh.html">首頁</a><a href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a class="here" href="https://venteng.github.io/Students-zh.html">實驗室成員</a><a href="https://venteng.github.io/Publication.html">論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">教學</a><a class="lang" href="https://venteng.github.io/Students.html">English</a></div>
 <h1>實驗室成員</h1>
 <p class="fh-tag">真正動手做研究的人。</p>
 <div class="fl-btns"><a href="#current">🧑‍🎓 現任成員</a><a href="#former">🎓 已畢業成員</a></div>
