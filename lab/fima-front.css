@@ -105,6 +105,8 @@
 .fl.ff .ff-cards,.fl.ff .ff-ways,.fl.ff .ff-two{grid-template-columns:1fr}
 .fl.ff .ff-row{grid-template-columns:1fr;gap:.1rem}
 .fl.ff .ff-two .ff-row{flex-direction:column;gap:.1rem}.fl.ff .ff-two .ff-row .d{order:0;text-align:left;max-width:none}
+/* on a phone the bar is three lines tall: it scrolls away with the page instead of staying on top */
+.fl.ff .ff-top{position:static}
 .fl.ff .ff-top .ff-w{padding:.45rem 0}
 .fl.ff .ff-top .fh-nav{justify-content:flex-start;margin:0 0 0 -.5rem;font-size:.86rem}.fl.ff .ff-top .fh-nav a{padding:.3rem .5rem}
 }

@@ -3,19 +3,25 @@ layout: default
 title: 實驗室成員
 ---
 
-<div class="fl fh">
-<link rel="stylesheet" href="/lab/fima-lab.css">
+<div class="fl ff fi fi-bar">
 <link rel="stylesheet" href="/lab/fima-home.css">
-<link rel="stylesheet" href="/lab/fima-page.css">
-<div class="fh-hero fp-hero"><div class="fh-in">
+<link rel="stylesheet" href="/lab/fima-front.css">
+<link rel="stylesheet" href="/lab/fima-inner.css">
+<div class="ff-top"><div class="ff-w">
+<a class="ff-me" href="https://venteng.github.io/index-zh.html">鄧惠文<span>Huei-Wen Teng</span></a>
 <div class="fh-nav"><a href="https://venteng.github.io/index-zh.html">首頁</a><a href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a class="here" href="https://venteng.github.io/Students-zh.html">實驗室成員</a><a href="https://venteng.github.io/Publication.html">論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">教學</a><a class="lang" href="https://venteng.github.io/Students.html">English</a></div>
-<h1>實驗室成員</h1>
-<p class="fh-tag">真正動手做研究的人。</p>
-<div class="fl-btns"><a href="#current">🧑‍🎓 現任成員</a><a href="#former">🎓 已畢業成員</a></div>
 </div></div>
 </div>
 
-<div class="fl fh fh-body fp fp-people" data-lang="zh" markdown="1">
+<div class="fl ff fi fi-head">
+<div class="ff-hero fi-hero"><div class="ff-w">
+<h1>實驗室成員</h1>
+<p class="fi-tag">真正動手做研究的人。</p>
+<div class="fi-jump"><a href="#current">現任成員</a><a href="#former">已畢業成員</a></div>
+</div></div>
+</div>
+
+<div class="fl ff fi fi-md fi-people" data-lang="zh" markdown="1">
 
 ## 現任成員 {#current}
 
@@ -194,8 +200,8 @@ title: 實驗室成員
    《信用評分模型中的時間序列預測》<br>
    🏆 109 年度科技部大專生研究計畫：林睿瑜（MOST109-2813-C-009-069-H）；范凱翔（MOST109-2813-C-009-060-M，康明軒教授指導）
 
----
+</div>
 
-🏠 [回首頁](https://venteng.github.io/index-zh.html)
-
+<div class="fl ff fi fi-tail">
+<div class="ff-foot"><div class="ff-w"><span>鄧惠文 Huei-Wen Teng · 國立陽明交通大學 FIMA Lab</span><span><a href="https://venteng.github.io/index-zh.html">回首頁</a></span></div></div>
 </div>

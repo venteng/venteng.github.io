@@ -3,24 +3,27 @@ layout: default
 title: FIMA Lab
 ---
 
-<div class="fl fh" data-lang="zh">
-<link rel="stylesheet" href="/lab/fima-lab.css">
+<div class="fl ff fi" data-lang="zh">
 <link rel="stylesheet" href="/lab/fima-home.css">
-<link rel="stylesheet" href="/lab/fima-page.css">
-<div class="fh-hero fp-hero"><div class="fh-in">
+<link rel="stylesheet" href="/lab/fima-front.css">
+<link rel="stylesheet" href="/lab/fima-inner.css">
+<div class="ff-top"><div class="ff-w">
+<a class="ff-me" href="https://venteng.github.io/index-zh.html">鄧惠文<span>Huei-Wen Teng</span></a>
 <div class="fh-nav"><a href="https://venteng.github.io/index-zh.html">首頁</a><a class="here" href="https://venteng.github.io/FIMA_Lab-zh.html"><img src="/lab/FIMA-Lab-square.svg" alt="">FIMA Lab</a><a href="https://venteng.github.io/Students-zh.html">實驗室成員</a><a href="https://venteng.github.io/Publication.html">論文列表</a><a href="https://venteng.github.io/Teaching-zh.html">教學</a><a class="lang" href="https://venteng.github.io/FIMA_Lab.html">English</a></div>
-<div class="fh-hg"><div>
-<h1>FIMA Lab</h1>
-<p class="fh-tag">讓資料說實話。</p>
-<p class="fp-quip">午餐前先模擬一萬種未來，再挑出最誠實的那一個。</p>
-<p class="fh-bio">歡迎來到 FIMA Lab！本實驗室由鄧惠文教授於 2010 年創立，現設於國立陽明交通大學。我們結合統計、機器學習、財務工程與金融科技，將資料轉化為實用、有實證依據的答案。我們與世界各地的學者合作發表研究、培育學生，並與業界攜手解決實際問題。誠摯歡迎研究人員、同學與企業與我們聯繫。</p>
-<div class="fl-btns"><a href="#research">🔬 研究領域</a><a href="#industry">🤝 產學合作</a><a href="#join">🚀 加入我們</a><a href="mailto:hwteng@nycu.edu.tw">✉️ hwteng@nycu.edu.tw</a></div>
-</div><img class="fp-logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab 標誌"></div>
 </div></div>
-<div class="fh-body">
-<h3 class="sec" id="research">我們的研究：三大領域</h3>
-<p class="lead">成員跨領域合作。每張圖都以模擬資料，即時重現我們的一項研究成果。</p>
-<div class="fl-grid">
+<div class="ff-hero fi-hero"><div class="ff-w ff-g fi-g">
+<div>
+<h1>FIMA Lab</h1>
+<p class="fi-tag">讓資料說實話。</p>
+<p class="fi-quip">午餐前先模擬一萬種未來，再挑出最誠實的那一個。</p>
+<p class="ff-lede">歡迎來到 FIMA Lab！本實驗室由鄧惠文教授於 2010 年創立，現設於國立陽明交通大學。我們結合統計、機器學習、財務工程與金融科技，將資料轉化為實用、有實證依據的答案。我們與世界各地的學者合作發表研究、培育學生，並與業界攜手解決實際問題。誠摯歡迎研究人員、同學與企業與我們聯繫。</p>
+<div class="fi-jump"><a href="#research">研究領域</a><a href="#industry">產學合作</a><a href="#join">加入我們</a><a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></div>
+</div>
+<img class="fi-logo" src="/lab/FIMA-Lab-square.svg" alt="FIMA Lab 標誌">
+</div></div>
+<div class="ff-sec fi-wide" id="research"><div class="ff-w">
+<div class="ff-lab"><div class="ff-n">01</div><h2>我們的研究：三大領域</h2><p>成員跨領域合作。每張圖都以模擬資料，即時重現我們的一項研究成果。</p></div>
+<div class="ff-cards fi-pillars">
 <div class="fl-card">
 <svg class="viz" id="fl-v1" viewBox="0 0 300 140" role="img" aria-label="核貸門檻從「最準確」移到「最賺錢」。圓點大小 = 貸款金額；紅色 = 違約。"></svg>
 <p class="cap">動態：核貸門檻從「最準確」移到「最賺錢」。圓點大小 = 貸款金額；紅色 = 違約。</p>
@@ -47,23 +50,29 @@ title: FIMA Lab
 <div class="now"><b>目前研究主題</b>💡 風險值（VaR）與預期損失（ES）<br>💡 半導體供應鏈的韌性<br>💡 金融市場預警系統<br>💡 由現有選擇權為不存在的選擇權定價<br>💡 跨市場的定價核（pricing kernel）<br>💡 保險建模：死亡率與解約率建模</div>
 </div>
 </div>
-<h3 class="sec" id="industry">業界夥伴？帶著您的問題來找我們！</h3>
+</div></div>
+<div class="ff-sec" id="industry"><div class="ff-w">
+<div class="ff-lab"><div class="ff-n">02</div><h2>業界夥伴？帶著您的問題來找我們！</h2></div>
 <ul class="fl-join">
 <li><span class="ic">💳</span><span><b>I. 可解釋 AI 與金融科技：</b>監理機關看得懂、同時算進獲利的信用評分與 AI 模型。</span></li>
 <li><span class="ic">📊</span><span><b>II. 交易與投資組合管理：</b>從價格、新聞與財務報表預測，再化為交易策略與投資組合。</span></li>
 <li><span class="ic">🛡️</span><span><b>III. 風險管理與衍生性金融商品：</b>巴塞爾規範下的風險值與預期損失，以及快速的蒙地卡羅定價與避險，適用於各類資產。</span></li>
 <li><span class="ic">✉️</span><span>歡迎來信洽談：<a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
 </ul>
-<h3 class="sec" id="join">想加入我們？一起創造影響力！</h3>
+</div></div>
+<div class="ff-sec" id="join"><div class="ff-w">
+<div class="ff-lab"><div class="ff-n">03</div><h2>想加入我們？一起創造影響力！</h2></div>
+<div>
 <ul class="fl-join">
 <li><span class="ic">🗓️</span><span><b>務必</b>參加每週三下午的實驗室會議。帶著問題來，點心通常有。</span></li>
 <li><span class="ic">📘</span><span>建議您修習我的 <i>Machine Learning &amp; FinTech</i> 課程，培養研究所需的能力。</span></li>
 <li><span class="ic">🧭</span><span>若您來自其他系所，建議參考<a href="https://imf.nycu.edu.tw/imf/ch/app/artwebsite/view?module=artwebsite&amp;id=5997&amp;serno=b1153a31-aa1c-46a2-8205-b611f9cffa7c">修課規劃</a>，打好財務金融的基礎。</span></li>
 <li><span class="ic">✉️</span><span>歡迎來信，並附上成績單、讀書計畫與履歷：<a href="mailto:hwteng@nycu.edu.tw">hwteng@nycu.edu.tw</a></span></li>
 </ul>
-<p style="margin-top:1.2rem">📚 研究成果：<a href="https://venteng.github.io/Publication.html">論文列表</a></p>
-<p class="fh-foot">🏠 <a href="https://venteng.github.io/index-zh.html">回首頁</a></p>
+<p class="ff-more">📚 研究成果：<a href="https://venteng.github.io/Publication.html">論文列表</a></p>
 </div>
+</div></div>
+<div class="ff-foot"><div class="ff-w"><span>鄧惠文 Huei-Wen Teng · 國立陽明交通大學 FIMA Lab</span><span><a href="https://venteng.github.io/index-zh.html">回首頁</a></span></div></div>
 </div>
 
 <script src="/lab/fima-lab.js"></script>

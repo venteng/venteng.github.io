@@ -1,0 +1,106 @@
+/* Inner pages (FIMA Lab, Lab Members, Publications, Teaching; English and Chinese), the 2026-12-27 look.
+   Loaded after fima-home.css (theme banner hidden, page color, the menu line .fh-nav) and fima-front.css (the homepage
+   look: top bar, navy hero, section labels, cards, footer). fima-lab.css and fima-page.css are NOT loaded any more.
+   Every wrapper is <div class="fl ff fi …">; every rule starts with .fl.ff so it beats the theme.
+   Two page shapes:
+   1. Lab Members, Publications, Teaching: four top-level blocks, in this order.
+      fi-bar  = the top bar. It is its own block so that it stays at the top of the window for the whole page.
+      fi-head = the navy hero: h1, fi-tag (the one light line), ff-lede (Teaching), fi-jump (buttons to the sections).
+      fi-md   = the body, ordinary markdown (markdown="1"); fi-people and fi-pubs add to it.
+                An h2 goes to the left column with its number and stays in view; all else goes to the right column.
+      fi-tail = the dark footer.
+   2. FIMA Lab: raw HTML in one wrapper <div class="fl ff fi">, built like the homepage (ff-top, ff-hero fi-hero, ff-sec, ff-foot). */
+.fl.ff.fi-head,.fl.ff.fi-md,.fl.ff.fi-tail{margin-top:0}
+.fl.ff.fi-bar{position:sticky;top:0;z-index:5}
+/* hero */
+.fl.ff .fi-hero{padding:2.9rem 0 3.1rem}
+.fl.ff .fi-hero h1{font-size:clamp(2.1rem,4.4vw,3.1rem);margin:0}
+.fl.ff .fi-tag{font-size:1.25rem;line-height:1.4;color:#d5e0ec;margin:.65rem 0 0}
+.fl.ff .fi-quip{font-style:italic;color:#9fb6d0;margin:.3rem 0 0}
+.fl.ff .fi-hero .ff-lede{font-size:1.06rem;max-width:44em;margin:1.15rem 0 0}
+.fl.ff .fi-jump{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.6rem 0 0}
+.fl.ff .fi-jump a{border:1px solid rgba(255,255,255,.45);border-radius:8px;color:#fff;padding:.42rem .9rem;font-size:.92rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.fl.ff .fi-jump a:hover{background:rgba(255,255,255,.12);color:#fff}
+.fl.ff .fi-jump a b{font-weight:400;color:#9fb6d0;margin-left:.45em}
+.fl.ff .fi-note{font-size:.86rem;color:#9fb6d0;margin:.95rem 0 0}
+.fl.ff .ff-g.fi-g{grid-template-columns:minmax(0,1fr) 180px}
+.fl.ff .fi-logo{width:180px;height:180px;max-width:none;border-radius:22px;background:#fff;padding:10px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+/* footer */
+.fl.ff .ff-foot a{color:#dbe5f1;text-decoration:underline;text-underline-offset:3px}
+.fl.ff .ff-foot a:hover{color:#fff}
+/* body in markdown: label column (the h2), then the content */
+.fl.ff.fi-md{--w:min(1120px,calc(100vw - 2.6rem));box-sizing:border-box;padding:3.2rem calc((100vw - var(--w))/2) 4rem;counter-reset:sec;
+ display:grid;grid-template-columns:calc(190px + 2.6rem) minmax(0,1fr);align-items:start;align-content:start;min-height:52vh}
+.fl.ff.fi-md>*{grid-column:2;min-width:0}
+/* The label stays in view while its section scrolls. span 60: it sits beside its section without making a row taller.
+   A label sticks until the end of the page body (the browser does not stop it at its own section), so the next label
+   slides over it: that is why each label has the page's background color and a height that covers the one before. */
+.fl.ff.fi-md>h2{grid-column:1;grid-row:span 60;position:sticky;top:4.6rem;scroll-margin-top:4.6rem;margin:0;padding-right:2.6rem;font-size:1.3rem;background:#f4f7fb;min-height:9.5rem}
+.fl.ff.fi-md>h2::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);display:block;font-size:.78rem;font-weight:600;letter-spacing:.14em;color:var(--green);margin-bottom:.3rem}
+.fl.ff.fi-md>h2:not(:first-child),.fl.ff.fi-md>h2:not(:first-child)+*{margin-top:3.4rem}
+/* the strip above an arriving label wipes the one before it, so two labels never touch */
+.fl.ff.fi-md>h2:not(:first-child){box-shadow:0 -4.5rem 0 #f4f7fb}
+.fl.ff.fi-md>h3{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin:1.9rem 0 .55rem}
+.fl.ff.fi-md>h2+h3{margin-top:.3rem}
+.fl.ff.fi-md[data-lang=zh]>h3{font-size:.9rem;letter-spacing:.06em}
+.fl.ff.fi-md a{color:var(--steel);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.fl.ff.fi-md a:hover{color:var(--navy)}
+/* a numbered list becomes one white card, one row per item */
+.fl.ff.fi-md ol{list-style:none;counter-reset:n;margin:0 0 .4rem;padding:.15rem 1.2rem;background:#fff;border:1px solid var(--line);border-radius:12px}
+.fl.ff.fi-md ol>li{counter-increment:n;position:relative;margin:0;padding:.8rem 0 .8rem 2.5rem;border-top:1px solid var(--line);line-height:1.55;break-inside:avoid}
+.fl.ff.fi-md ol>li:first-child{border-top:0}
+.fl.ff.fi-md ol>li::before{content:counter(n);position:absolute;left:0;top:.88rem;font-size:.86rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--steel)}
+.fl.ff.fi-md li strong{color:var(--navy)}
+.fl.ff.fi-md li em{color:#44566b}
+.fl.ff.fi-md li a em{color:inherit}
+/* Lab Members: two columns on a wide screen */
+@media (min-width:1000px){.fl.ff.fi-people ol{columns:2;column-gap:2.4rem;column-rule:1px solid var(--line)}
+.fl.ff.fi-people ol>li{border-top:0;border-bottom:1px solid var(--line)}
+/* in two columns each row carries its line below; this strip hides the last one, which would double the card's edge */
+.fl.ff.fi-people ol{position:relative}
+.fl.ff.fi-people ol::after{content:"";position:absolute;left:1px;right:1px;bottom:0;height:calc(.15rem + 1px);background:#fff;border-radius:0 0 11px 11px}}
+/* Publications: the accepted-manuscript link as a small tag */
+.fl.ff.fi-pubs ol a[href*="/papers/"]{font-size:.72rem;font-weight:600;color:var(--steel);background:#e8f0f8;border-radius:4px;padding:.05rem .45rem;text-decoration:none;white-space:nowrap}
+.fl.ff.fi-pubs ol a[href*="/papers/"]:hover{background:#d6e4f2}
+/* Teaching: each table row becomes a course card (course, level, materials) */
+.fl.ff.fi-md table{display:block;width:auto;margin:0;border:0;overflow:visible;word-break:normal}
+.fl.ff.fi-md thead{display:none}
+.fl.ff.fi-md tbody{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.fl.ff.fi-md tr{display:flex;flex-direction:column;align-items:flex-start;background:#fff;border:1px solid var(--line);border-top:3px solid var(--steel);border-radius:0 0 12px 12px;padding:1.1rem 1.2rem 1.2rem}
+.fl.ff.fi-md td{border:0;padding:0}
+.fl.ff.fi-md td:first-child{font-size:1.1rem;font-weight:700;color:var(--navy);line-height:1.3}
+.fl.ff.fi-md td:nth-child(2){margin-top:.3rem;font-size:.88rem;color:var(--mute)}
+/* a row with no materials: the build writes a non-breaking space in the cell, so :empty never matches; the cell is given no height instead */
+.fl.ff.fi-md td:nth-child(3){margin-top:auto;font-size:0;line-height:0}
+.fl.ff.fi-md td:nth-child(3) a{display:inline-block;margin-top:.95rem;line-height:1.5;font-size:.92rem;font-weight:600}
+.fl.ff.fi-md td:nth-child(3) a::before{content:"Materials: "}
+.fl.ff.fi-md[data-lang=zh] td:nth-child(3) a::before{content:"教材："}
+/* FIMA Lab page */
+.fl.ff.fi .ff-lab h2{font-size:1.3rem}
+.fl.ff .fi-wide .ff-w{grid-template-columns:1fr;gap:1.5rem}
+.fl.ff .fi-wide .ff-lab{position:static;max-width:46rem}
+.fl.ff div.fl-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1rem 1.15rem}
+.fl.ff div.fl-card h4{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin:0 0 .3rem}
+.fl.ff div.fl-card p{font-size:.93rem;line-height:1.6;margin:0 0 .7rem}
+.fl.ff div.fl-card .q{font-size:1rem;line-height:1.5;margin:0 0 .65rem}
+.fl.ff div.fl-card .q b{color:var(--navy)}
+.fl.ff div.fl-card .now{font-size:.9rem;line-height:1.6;margin:.85rem 0 0;padding-top:.75rem;border-top:1px solid var(--line)}
+.fl.ff div.fl-card .now b{display:block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:.25rem}
+.fl.ff .fl-join{list-style:none;margin:0;padding:.2rem 1.2rem;background:#fff;border:1px solid var(--line);border-radius:12px}
+.fl.ff .fl-join li{display:flex;gap:.9rem;align-items:flex-start;margin:0;padding:.8rem 0;border-top:1px solid var(--line);line-height:1.55}
+.fl.ff .fl-join li:first-child{border-top:0}
+.fl.ff .fl-join .ic{font-size:1.3rem;line-height:1.2;flex:0 0 2rem;text-align:center}
+@media (max-width:900px){
+.fl.ff.fi-bar{position:static}
+.fl.ff .fi-hero{padding:2rem 0 2.3rem}
+.fl.ff .ff-g.fi-g{grid-template-columns:1fr}.fl.ff .fi-logo{display:none}
+.fl.ff.fi-md{display:block;padding-top:2.2rem;padding-bottom:3rem}
+.fl.ff.fi-md>h2{position:static;min-height:0;padding:0;margin:0 0 .8rem}
+.fl.ff.fi-md>h2:not(:first-child){margin-top:2.6rem;box-shadow:none}
+.fl.ff.fi-md>h2:not(:first-child)+*{margin-top:0}
+.fl.ff.fi-md ol{padding:.1rem .9rem}.fl.ff.fi-md ol>li{padding-left:2.1rem}
+.fl.ff.fi-md tbody{grid-template-columns:1fr}
+/* the three pillar cards: one row the reader swipes (her rule, 2026-12-18: horizontal) */
+.fl.ff .ff-cards.fi-pillars{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(280px,84%);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 .8rem}
+.fl.ff .fi-pillars .fl-card{scroll-snap-align:start}
+}
